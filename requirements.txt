@@ -1,0 +1,23 @@
+# Core Vision Backbone & Machine Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+opencv-python>=4.8.0
+scikit-image>=0.22.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+joblib>=1.3.0
+
+# Data Processing & Annotation Decoders
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+pyyaml>=6.0
+mcos-decoder>=0.1.0
+
+# Plotting & Image I/O
+matplotlib>=3.7.0
+pillow>=10.0.0
+
+# Testing
+pytest>=7.4.0

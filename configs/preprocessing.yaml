@@ -1,0 +1,23 @@
+# Preprocessing Configuration
+sampling:
+  default_stride: 5
+  min_bbox_area: 16  # in pixels (4x4)
+  padding_factor: 0.15 # for crops
+
+splits:
+  ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  seed: 42
+  group_by: "source_video_id"
+  stratify_by: "canonical_class"
+
+crops:
+  target_size: [128, 128]
+  min_crop_size: [16, 16]
+
+yolo:
+  img_size: 640
+  format: "normalized_xywh"
+

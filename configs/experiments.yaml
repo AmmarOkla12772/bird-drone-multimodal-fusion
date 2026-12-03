@@ -1,0 +1,29 @@
+# Experiment Configuration
+experiments:
+  hog_svm:
+    features: "hog"
+    orientations: 9
+    pixels_per_cell: [8, 8]
+    cells_per_block: [2, 2]
+    classifier: "svm_linear"
+    c_param: 1.0
+
+  yolo:
+    architectures:
+      primary: "yolo26n.pt"
+      fallback: "yolo11n.pt"
+    epochs: 50
+    batch_size: 16
+    img_size: 640
+
+  motion_rf:
+    classifier: "random_forest"
+    n_estimators: 100
+    max_depth: 10
+    window_sizes: [5, 10, 15]
+    min_observations: 5
+
+  late_fusion:
+    method: "weighted_probability"
+    grid_weights: [0.0, 0.2, 0.4, 0.5, 0.6, 0.8, 1.0]
+

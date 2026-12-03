@@ -1,0 +1,56 @@
+# Dataset Configuration for Bird-Drone Recognition
+datasets:
+  svanstrom:
+    name: "Svanström Multi-Sensor Drone Detection"
+    paper_citation: "Svanström et al., Data in Brief 39 (2021) 107521"
+    root_dir: "../Drone-detection-dataset-master/Drone-detection-dataset-master"
+    data_dir: "Data"
+    video_ir_dir: "Data/Video_IR"
+    video_v_dir: "Data/Video_V"
+    metadata_excel: "Data/Video_dataset_description.xlsx"
+    classes:
+      raw: ["AIRPLANE", "BIRD", "DRONE", "HELICOPTER"]
+      binary_target:
+        BIRD: 0
+        DRONE: 1
+      exclude: ["AIRPLANE", "HELICOPTER"]
+    modalities:
+      Video_IR: "IR"
+      Video_V: "RGB"
+    mcos_decoder_params:
+      frame_depth: 5
+      bbox_size: 80
+      empty_size: 112
+
+  lat_birddrone:
+    name: "LAT-BirdDrone"
+    paper_citation: "Ke et al., Data in Brief 64 (2026) 112333"
+    root_dir: "../LAT-BirdDrone"
+    bird_dir: "bird2025"
+    drone_dir: "drone2025"
+    classes:
+      bird_raw_id: 1
+      drone_raw_id: 0
+      binary_target:
+        bird: 0
+        drone: 1
+    modality_default: "IR"
+    bird_video_dir: "bird2025/birdvideo"
+    bird_video_labels: "bird2025/birdvideo/labels"
+    bird_picture_images: "bird2025/birdpicture/images"
+    bird_picture_labels: "bird2025/birdpicture/labels"
+    drone_video_dir: "drone2025/dronevideo"
+    drone_video_labels: "drone2025/dronevideo/labels"
+    drone_picture_images: "drone2025/dronepicture/images"
+    drone_picture_labels: "drone2025/dronepicture/labels"
+
+canonical_classes:
+  0: "bird"
+  1: "drone"
+
+output:
+  reports_dir: "reports/audits"
+  samples_dir: "reports/samples"
+  manifests_dir: "data/manifests"
+  processed_dir: "data/processed"
+
