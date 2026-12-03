@@ -1,0 +1,230 @@
+{
+  "svanstrom": {
+    "dataset_name": "Svanstr\u00f6m Multi-Sensor Drone Detection",
+    "root_path": "../Drone-detection-dataset-master/Drone-detection-dataset-master",
+    "total_files": 1396,
+    "total_size_bytes": 357150001,
+    "file_extensions": {
+      ".mp4": 652,
+      "": 1,
+      ".md": 1,
+      ".m": 1,
+      ".xlsx": 1,
+      ".wav": 90,
+      ".mat": 650
+    },
+    "video_count": 652,
+    "image_count": 0,
+    "annotation_file_count": 650,
+    "readable_videos": 650,
+    "corrupt_files": [],
+    "modalities": {
+      "IR": 365,
+      "RGB": 285
+    },
+    "class_counts": {
+      "DRONE": 271,
+      "AIRPLANE": 133,
+      "BIRD": 130,
+      "HELICOPTER": 116
+    },
+    "video_resolutions": {
+      "320x256 (IR)": 365,
+      "640x512 (RGB)": 285
+    },
+    "fps_distribution": {
+      "30.0": 650
+    },
+    "total_duration_sec": 6716.666666666667,
+    "total_annotated_frames": 0,
+    "valid_annotations": 0,
+    "target_absent_frames": 0,
+    "invalid_annotations": 0,
+    "available_trajectories": 0,
+    "trajectory_lengths": [],
+    "anomalies": [
+      {
+        "severity": "WARNING",
+        "check_id": 18,
+        "check_name": "class_imbalance",
+        "dataset": "svanstrom",
+        "source_video_id": "dataset_level",
+        "frame_index": null,
+        "message": "Severe class imbalance observed: bird=5195, drone=0 (ratio=inf)",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_001",
+        "frame_index": 94,
+        "message": "Track 1 coordinate jump of 296.2 px/frame (dx=-248.0, dy=-162.0)",
+        "details": {}
+      },
+      {
+        "severity": "INFO",
+        "check_id": 12,
+        "check_name": "trajectory_frame_gap",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_001",
+        "frame_index": 253,
+        "message": "Gap of 75 frames in track 1 between frame 178 and 253",
+        "details": {}
+      },
+      {
+        "severity": "INFO",
+        "check_id": 12,
+        "check_name": "trajectory_frame_gap",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_008",
+        "frame_index": 100,
+        "message": "Gap of 50 frames in track 1 between frame 50 and 100",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_008",
+        "frame_index": 198,
+        "message": "Track 1 coordinate jump of 305.5 px/frame (dx=293.8, dy=83.9)",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_009",
+        "frame_index": 41,
+        "message": "Track 1 coordinate jump of 217.2 px/frame (dx=202.7, dy=-78.1)",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_009",
+        "frame_index": 96,
+        "message": "Track 1 coordinate jump of 274.7 px/frame (dx=272.9, dy=31.5)",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_011",
+        "frame_index": 150,
+        "message": "Track 1 coordinate jump of 189.9 px/frame (dx=-137.0, dy=-131.5)",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_011",
+        "frame_index": 245,
+        "message": "Track 1 coordinate jump of 203.1 px/frame (dx=-203.0, dy=-7.8)",
+        "details": {}
+      },
+      {
+        "severity": "WARNING",
+        "check_id": 15,
+        "check_name": "large_coordinate_jump",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_013",
+        "frame_index": 88,
+        "message": "Track 1 coordinate jump of 261.3 px/frame (dx=-260.0, dy=26.5)",
+        "details": {}
+      },
+      {
+        "severity": "INFO",
+        "check_id": 12,
+        "check_name": "trajectory_frame_gap",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_015",
+        "frame_index": 286,
+        "message": "Gap of 218 frames in track 1 between frame 68 and 286",
+        "details": {}
+      },
+      {
+        "severity": "INFO",
+        "check_id": 12,
+        "check_name": "trajectory_frame_gap",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_018",
+        "frame_index": 157,
+        "message": "Gap of 145 frames in track 1 between frame 12 and 157",
+        "details": {}
+      },
+      {
+        "severity": "INFO",
+        "check_id": 12,
+        "check_name": "trajectory_frame_gap",
+        "dataset": "svanstrom",
+        "source_video_id": "IR_BIRD_019",
+        "frame_index": 173,
+        "message": "Gap of 66 frames in track 1 between frame 107 and 173",
+        "details": {}
+      }
+    ]
+  },
+  "lat_birddrone": {
+    "dataset_name": "LAT-BirdDrone",
+    "root_path": "../LAT-BirdDrone",
+    "total_files": 298178,
+    "total_size_bytes": 12898844595,
+    "file_extensions": {
+      ".jpg": 145485,
+      ".txt": 152558,
+      ".mp4": 75,
+      ".json": 60
+    },
+    "video_count": 75,
+    "image_count": 145485,
+    "annotation_file_count": 152618,
+    "readable_videos": 75,
+    "corrupt_files": [],
+    "modalities": {
+      "IR": 75
+    },
+    "class_counts": {
+      "bird_videos": 60,
+      "drone_videos": 15,
+      "bird_picture_sequences": 50,
+      "drone_picture_sequences": 100
+    },
+    "video_resolutions": {
+      "1920x1080 (bird)": 60,
+      "640x512 (drone)": 15
+    },
+    "fps_distribution": {
+      "25.0": 75
+    },
+    "total_duration_sec": 3000.0,
+    "total_annotated_frames": 0,
+    "valid_annotations": 0,
+    "target_absent_frames": 0,
+    "invalid_annotations": 0,
+    "available_trajectories": 0,
+    "trajectory_lengths": [],
+    "anomalies": [
+      {
+        "severity": "WARNING",
+        "check_id": 18,
+        "check_name": "class_imbalance",
+        "dataset": "lat_birddrone",
+        "source_video_id": "dataset_level",
+        "frame_index": null,
+        "message": "Severe class imbalance observed: bird=32099, drone=0 (ratio=inf)",
+        "details": {}
+      }
+    ]
+  }
+}

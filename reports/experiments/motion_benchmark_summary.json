@@ -1,0 +1,907 @@
+{
+  "test_overall": {
+    "accuracy": 0.9289450410612761,
+    "macro_f1": 0.9219325777132441,
+    "precision": 0.9138955965051345,
+    "recall": 0.9326843504072437,
+    "roc_auc": 0.9713568097475727,
+    "bird_precision": 0.9704614402043749,
+    "bird_recall": 0.9214675560946027,
+    "bird_f1": 0.9453301189828136,
+    "drone_precision": 0.8573297528058941,
+    "drone_recall": 0.9439011447198847,
+    "drone_f1": 0.8985350364436747,
+    "confusion_matrix": [
+      [
+        24312,
+        2072
+      ],
+      [
+        740,
+        12451
+      ]
+    ],
+    "sample_count_test": 39575,
+    "max_depth": 16,
+    "feature_importances": [
+      {
+        "feature": "norm_mean_accel",
+        "importance": 0.18956427682106092
+      },
+      {
+        "feature": "norm_mean_jerk",
+        "importance": 0.16781124536920358
+      },
+      {
+        "feature": "norm_speed_cv",
+        "importance": 0.0767426647509024
+      },
+      {
+        "feature": "mean_turn_rate",
+        "importance": 0.06744976506658058
+      },
+      {
+        "feature": "std_area_change_rate",
+        "importance": 0.06561791002934425
+      },
+      {
+        "feature": "aspect_ratio_var_coef",
+        "importance": 0.040924409962851786
+      },
+      {
+        "feature": "norm_max_accel",
+        "importance": 0.03976509066836841
+      },
+      {
+        "feature": "mean_area_change_rate",
+        "importance": 0.037821683548086654
+      },
+      {
+        "feature": "norm_min_speed",
+        "importance": 0.036841245890817366
+      },
+      {
+        "feature": "norm_std_speed",
+        "importance": 0.03449867715168041
+      },
+      {
+        "feature": "vertical_to_horizontal_ratio",
+        "importance": 0.033772113383782346
+      },
+      {
+        "feature": "norm_std_accel",
+        "importance": 0.03345875410970548
+      },
+      {
+        "feature": "norm_std_jerk",
+        "importance": 0.03231121345741367
+      },
+      {
+        "feature": "norm_mean_speed",
+        "importance": 0.031246811588210955
+      },
+      {
+        "feature": "norm_max_speed",
+        "importance": 0.029363203963310797
+      },
+      {
+        "feature": "tortuosity_straightness",
+        "importance": 0.027200793081139853
+      },
+      {
+        "feature": "max_turn_rate",
+        "importance": 0.019380785842823885
+      },
+      {
+        "feature": "flight_direction_consistency",
+        "importance": 0.015083901516192964
+      },
+      {
+        "feature": "std_turn_rate",
+        "importance": 0.01365136944759569
+      },
+      {
+        "feature": "hover_fraction",
+        "importance": 0.0038743719305755118
+      },
+      {
+        "feature": "heading_entropy",
+        "importance": 0.0036197124203525485
+      }
+    ],
+    "classification_report": {
+      "bird": {
+        "precision": 0.9704614402043749,
+        "recall": 0.9214675560946027,
+        "f1-score": 0.9453301189828136,
+        "support": 26384.0
+      },
+      "drone": {
+        "precision": 0.8573297528058941,
+        "recall": 0.9439011447198847,
+        "f1-score": 0.8985350364436747,
+        "support": 13191.0
+      },
+      "accuracy": 0.9289450410612761,
+      "macro avg": {
+        "precision": 0.9138955965051345,
+        "recall": 0.9326843504072437,
+        "f1-score": 0.9219325777132441,
+        "support": 39575.0
+      },
+      "weighted avg": {
+        "precision": 0.9327527835152185,
+        "recall": 0.9289450410612761,
+        "f1-score": 0.9297325464300965,
+        "support": 39575.0
+      }
+    }
+  },
+  "by_stratum": {
+    "lat_birddrone_IR": {
+      "accuracy": 0.9801470588235294,
+      "macro_f1": 0.9415095576007986,
+      "precision": 0.910794153578772,
+      "recall": 0.97884449987099,
+      "roc_auc": 0.9968722943722944,
+      "bird_precision": 0.9978335178855134,
+      "bird_recall": 0.9804162724692526,
+      "bird_f1": 0.9890482212307031,
+      "drone_precision": 0.8237547892720306,
+      "drone_recall": 0.9772727272727273,
+      "drone_f1": 0.893970893970894,
+      "confusion_matrix": [
+        [
+          20726,
+          414
+        ],
+        [
+          45,
+          1935
+        ]
+      ],
+      "sample_count_test": 23120,
+      "max_depth": 16,
+      "feature_importances": [
+        {
+          "feature": "norm_mean_accel",
+          "importance": 0.18956427682106092
+        },
+        {
+          "feature": "norm_mean_jerk",
+          "importance": 0.16781124536920358
+        },
+        {
+          "feature": "norm_speed_cv",
+          "importance": 0.0767426647509024
+        },
+        {
+          "feature": "mean_turn_rate",
+          "importance": 0.06744976506658058
+        },
+        {
+          "feature": "std_area_change_rate",
+          "importance": 0.06561791002934425
+        },
+        {
+          "feature": "aspect_ratio_var_coef",
+          "importance": 0.040924409962851786
+        },
+        {
+          "feature": "norm_max_accel",
+          "importance": 0.03976509066836841
+        },
+        {
+          "feature": "mean_area_change_rate",
+          "importance": 0.037821683548086654
+        },
+        {
+          "feature": "norm_min_speed",
+          "importance": 0.036841245890817366
+        },
+        {
+          "feature": "norm_std_speed",
+          "importance": 0.03449867715168041
+        },
+        {
+          "feature": "vertical_to_horizontal_ratio",
+          "importance": 0.033772113383782346
+        },
+        {
+          "feature": "norm_std_accel",
+          "importance": 0.03345875410970548
+        },
+        {
+          "feature": "norm_std_jerk",
+          "importance": 0.03231121345741367
+        },
+        {
+          "feature": "norm_mean_speed",
+          "importance": 0.031246811588210955
+        },
+        {
+          "feature": "norm_max_speed",
+          "importance": 0.029363203963310797
+        },
+        {
+          "feature": "tortuosity_straightness",
+          "importance": 0.027200793081139853
+        },
+        {
+          "feature": "max_turn_rate",
+          "importance": 0.019380785842823885
+        },
+        {
+          "feature": "flight_direction_consistency",
+          "importance": 0.015083901516192964
+        },
+        {
+          "feature": "std_turn_rate",
+          "importance": 0.01365136944759569
+        },
+        {
+          "feature": "hover_fraction",
+          "importance": 0.0038743719305755118
+        },
+        {
+          "feature": "heading_entropy",
+          "importance": 0.0036197124203525485
+        }
+      ]
+    },
+    "svanstrom_IR": {
+      "accuracy": 0.8615465544450289,
+      "macro_f1": 0.8222081261275644,
+      "precision": 0.9045753530329379,
+      "recall": 0.793435444465326,
+      "roc_auc": 0.9202545386205601,
+      "bird_precision": 0.9763655462184874,
+      "bird_recall": 0.5939297124600639,
+      "bird_f1": 0.7385776718315455,
+      "drone_precision": 0.8327851598473885,
+      "drone_recall": 0.9929411764705882,
+      "drone_f1": 0.9058385804235833,
+      "confusion_matrix": [
+        [
+          1859,
+          1271
+        ],
+        [
+          45,
+          6330
+        ]
+      ],
+      "sample_count_test": 9505,
+      "max_depth": 16,
+      "feature_importances": [
+        {
+          "feature": "norm_mean_accel",
+          "importance": 0.18956427682106092
+        },
+        {
+          "feature": "norm_mean_jerk",
+          "importance": 0.16781124536920358
+        },
+        {
+          "feature": "norm_speed_cv",
+          "importance": 0.0767426647509024
+        },
+        {
+          "feature": "mean_turn_rate",
+          "importance": 0.06744976506658058
+        },
+        {
+          "feature": "std_area_change_rate",
+          "importance": 0.06561791002934425
+        },
+        {
+          "feature": "aspect_ratio_var_coef",
+          "importance": 0.040924409962851786
+        },
+        {
+          "feature": "norm_max_accel",
+          "importance": 0.03976509066836841
+        },
+        {
+          "feature": "mean_area_change_rate",
+          "importance": 0.037821683548086654
+        },
+        {
+          "feature": "norm_min_speed",
+          "importance": 0.036841245890817366
+        },
+        {
+          "feature": "norm_std_speed",
+          "importance": 0.03449867715168041
+        },
+        {
+          "feature": "vertical_to_horizontal_ratio",
+          "importance": 0.033772113383782346
+        },
+        {
+          "feature": "norm_std_accel",
+          "importance": 0.03345875410970548
+        },
+        {
+          "feature": "norm_std_jerk",
+          "importance": 0.03231121345741367
+        },
+        {
+          "feature": "norm_mean_speed",
+          "importance": 0.031246811588210955
+        },
+        {
+          "feature": "norm_max_speed",
+          "importance": 0.029363203963310797
+        },
+        {
+          "feature": "tortuosity_straightness",
+          "importance": 0.027200793081139853
+        },
+        {
+          "feature": "max_turn_rate",
+          "importance": 0.019380785842823885
+        },
+        {
+          "feature": "flight_direction_consistency",
+          "importance": 0.015083901516192964
+        },
+        {
+          "feature": "std_turn_rate",
+          "importance": 0.01365136944759569
+        },
+        {
+          "feature": "hover_fraction",
+          "importance": 0.0038743719305755118
+        },
+        {
+          "feature": "heading_entropy",
+          "importance": 0.0036197124203525485
+        }
+      ]
+    },
+    "svanstrom_RGB": {
+      "accuracy": 0.8507913669064748,
+      "macro_f1": 0.8294400588946105,
+      "precision": 0.8209594535281947,
+      "recall": 0.8412630593788466,
+      "roc_auc": 0.9002979858566272,
+      "bird_precision": 0.7265460664703408,
+      "bird_recall": 0.8169347209082308,
+      "bird_f1": 0.7690937430416388,
+      "drone_precision": 0.9153728405860485,
+      "drone_recall": 0.8655913978494624,
+      "drone_f1": 0.8897863747475822,
+      "confusion_matrix": [
+        [
+          1727,
+          387
+        ],
+        [
+          650,
+          4186
+        ]
+      ],
+      "sample_count_test": 6950,
+      "max_depth": 16,
+      "feature_importances": [
+        {
+          "feature": "norm_mean_accel",
+          "importance": 0.18956427682106092
+        },
+        {
+          "feature": "norm_mean_jerk",
+          "importance": 0.16781124536920358
+        },
+        {
+          "feature": "norm_speed_cv",
+          "importance": 0.0767426647509024
+        },
+        {
+          "feature": "mean_turn_rate",
+          "importance": 0.06744976506658058
+        },
+        {
+          "feature": "std_area_change_rate",
+          "importance": 0.06561791002934425
+        },
+        {
+          "feature": "aspect_ratio_var_coef",
+          "importance": 0.040924409962851786
+        },
+        {
+          "feature": "norm_max_accel",
+          "importance": 0.03976509066836841
+        },
+        {
+          "feature": "mean_area_change_rate",
+          "importance": 0.037821683548086654
+        },
+        {
+          "feature": "norm_min_speed",
+          "importance": 0.036841245890817366
+        },
+        {
+          "feature": "norm_std_speed",
+          "importance": 0.03449867715168041
+        },
+        {
+          "feature": "vertical_to_horizontal_ratio",
+          "importance": 0.033772113383782346
+        },
+        {
+          "feature": "norm_std_accel",
+          "importance": 0.03345875410970548
+        },
+        {
+          "feature": "norm_std_jerk",
+          "importance": 0.03231121345741367
+        },
+        {
+          "feature": "norm_mean_speed",
+          "importance": 0.031246811588210955
+        },
+        {
+          "feature": "norm_max_speed",
+          "importance": 0.029363203963310797
+        },
+        {
+          "feature": "tortuosity_straightness",
+          "importance": 0.027200793081139853
+        },
+        {
+          "feature": "max_turn_rate",
+          "importance": 0.019380785842823885
+        },
+        {
+          "feature": "flight_direction_consistency",
+          "importance": 0.015083901516192964
+        },
+        {
+          "feature": "std_turn_rate",
+          "importance": 0.01365136944759569
+        },
+        {
+          "feature": "hover_fraction",
+          "importance": 0.0038743719305755118
+        },
+        {
+          "feature": "heading_entropy",
+          "importance": 0.0036197124203525485
+        }
+      ]
+    }
+  },
+  "centroid_only_ablation": {
+    "accuracy": 0.9240682248894504,
+    "macro_f1": 0.91674673200267,
+    "precision": 0.9083209248997242,
+    "recall": 0.9283824031090717,
+    "roc_auc": 0.9690989082293692,
+    "bird_precision": 0.9689493320495848,
+    "bird_recall": 0.9154411764705882,
+    "bird_f1": 0.9414355596265908,
+    "drone_precision": 0.8476925177498634,
+    "drone_recall": 0.9413236297475551,
+    "drone_f1": 0.8920579043787492,
+    "confusion_matrix": [
+      [
+        24153,
+        2231
+      ],
+      [
+        774,
+        12417
+      ]
+    ],
+    "sample_count_test": 39575,
+    "max_depth": 16,
+    "feature_importances": [
+      {
+        "feature": "norm_mean_accel",
+        "importance": 0.22624399663553746
+      },
+      {
+        "feature": "norm_mean_jerk",
+        "importance": 0.1918476560245604
+      },
+      {
+        "feature": "norm_speed_cv",
+        "importance": 0.0761449888154383
+      },
+      {
+        "feature": "mean_turn_rate",
+        "importance": 0.07491348126284153
+      },
+      {
+        "feature": "norm_std_accel",
+        "importance": 0.05385039291431851
+      },
+      {
+        "feature": "norm_max_accel",
+        "importance": 0.05099984139128136
+      },
+      {
+        "feature": "norm_std_jerk",
+        "importance": 0.04236577198819729
+      },
+      {
+        "feature": "vertical_to_horizontal_ratio",
+        "importance": 0.041897492703795045
+      },
+      {
+        "feature": "norm_min_speed",
+        "importance": 0.03922187850320382
+      },
+      {
+        "feature": "norm_mean_speed",
+        "importance": 0.03742398308354835
+      },
+      {
+        "feature": "norm_max_speed",
+        "importance": 0.034634757299377796
+      },
+      {
+        "feature": "norm_std_speed",
+        "importance": 0.0337653562432753
+      },
+      {
+        "feature": "tortuosity_straightness",
+        "importance": 0.026435209649016533
+      },
+      {
+        "feature": "max_turn_rate",
+        "importance": 0.02565221683329629
+      },
+      {
+        "feature": "std_turn_rate",
+        "importance": 0.01925397548123372
+      },
+      {
+        "feature": "flight_direction_consistency",
+        "importance": 0.017192358378407168
+      },
+      {
+        "feature": "hover_fraction",
+        "importance": 0.004301204489325581
+      },
+      {
+        "feature": "heading_entropy",
+        "importance": 0.0038554383033456525
+      }
+    ]
+  },
+  "svanstrom_only_rf": {
+    "accuracy": 0.8871467639015497,
+    "macro_f1": 0.8679641290135234,
+    "precision": 0.8745068878174092,
+    "recall": 0.8623209582693689,
+    "roc_auc": 0.9122757859928489,
+    "bird_precision": 0.842883174731727,
+    "bird_recall": 0.793859649122807,
+    "bird_f1": 0.817637238534813,
+    "drone_precision": 0.9061306009030914,
+    "drone_recall": 0.9307822674159307,
+    "drone_f1": 0.9182910194922339,
+    "confusion_matrix": [
+      [
+        4163,
+        1081
+      ],
+      [
+        776,
+        10435
+      ]
+    ],
+    "sample_count_test": 16455,
+    "max_depth": 8,
+    "feature_importances": [
+      {
+        "feature": "norm_mean_accel",
+        "importance": 0.1768182922505286
+      },
+      {
+        "feature": "norm_mean_jerk",
+        "importance": 0.16954442667350747
+      },
+      {
+        "feature": "norm_speed_cv",
+        "importance": 0.09858335348445171
+      },
+      {
+        "feature": "norm_std_speed",
+        "importance": 0.061348840680980184
+      },
+      {
+        "feature": "norm_min_speed",
+        "importance": 0.06035481191684728
+      },
+      {
+        "feature": "norm_max_speed",
+        "importance": 0.05973865083517151
+      },
+      {
+        "feature": "mean_turn_rate",
+        "importance": 0.05335774043698462
+      },
+      {
+        "feature": "std_area_change_rate",
+        "importance": 0.0459862977909229
+      },
+      {
+        "feature": "norm_mean_speed",
+        "importance": 0.04530391753080898
+      },
+      {
+        "feature": "norm_max_accel",
+        "importance": 0.03859763950567459
+      },
+      {
+        "feature": "tortuosity_straightness",
+        "importance": 0.0356738981923463
+      },
+      {
+        "feature": "vertical_to_horizontal_ratio",
+        "importance": 0.023480146729484837
+      },
+      {
+        "feature": "norm_std_accel",
+        "importance": 0.023372398884233928
+      },
+      {
+        "feature": "max_turn_rate",
+        "importance": 0.02147452924225809
+      },
+      {
+        "feature": "aspect_ratio_var_coef",
+        "importance": 0.02107516906582091
+      },
+      {
+        "feature": "norm_std_jerk",
+        "importance": 0.017107516325278172
+      },
+      {
+        "feature": "std_turn_rate",
+        "importance": 0.015106258852763106
+      },
+      {
+        "feature": "mean_area_change_rate",
+        "importance": 0.01479808078415399
+      },
+      {
+        "feature": "flight_direction_consistency",
+        "importance": 0.013070510400010317
+      },
+      {
+        "feature": "hover_fraction",
+        "importance": 0.003799033731652214
+      },
+      {
+        "feature": "heading_entropy",
+        "importance": 0.0014084866861203509
+      }
+    ]
+  },
+  "cross_dataset_sv_to_lat": {
+    "accuracy": 0.8392301038062284,
+    "macro_f1": 0.6482936754832624,
+    "precision": 0.623283528645729,
+    "recall": 0.7299028602008735,
+    "roc_auc": 0.7961533499612969,
+    "bird_precision": 0.9581383118590586,
+    "bird_recall": 0.8618259224219489,
+    "bird_f1": 0.907433694434068,
+    "drone_precision": 0.2884287454323995,
+    "drone_recall": 0.597979797979798,
+    "drone_f1": 0.38915365653245687,
+    "confusion_matrix": [
+      [
+        18219,
+        2921
+      ],
+      [
+        796,
+        1184
+      ]
+    ],
+    "sample_count_test": 23120,
+    "max_depth": 8,
+    "feature_importances": [
+      {
+        "feature": "norm_mean_accel",
+        "importance": 0.1768182922505286
+      },
+      {
+        "feature": "norm_mean_jerk",
+        "importance": 0.16954442667350747
+      },
+      {
+        "feature": "norm_speed_cv",
+        "importance": 0.09858335348445171
+      },
+      {
+        "feature": "norm_std_speed",
+        "importance": 0.061348840680980184
+      },
+      {
+        "feature": "norm_min_speed",
+        "importance": 0.06035481191684728
+      },
+      {
+        "feature": "norm_max_speed",
+        "importance": 0.05973865083517151
+      },
+      {
+        "feature": "mean_turn_rate",
+        "importance": 0.05335774043698462
+      },
+      {
+        "feature": "std_area_change_rate",
+        "importance": 0.0459862977909229
+      },
+      {
+        "feature": "norm_mean_speed",
+        "importance": 0.04530391753080898
+      },
+      {
+        "feature": "norm_max_accel",
+        "importance": 0.03859763950567459
+      },
+      {
+        "feature": "tortuosity_straightness",
+        "importance": 0.0356738981923463
+      },
+      {
+        "feature": "vertical_to_horizontal_ratio",
+        "importance": 0.023480146729484837
+      },
+      {
+        "feature": "norm_std_accel",
+        "importance": 0.023372398884233928
+      },
+      {
+        "feature": "max_turn_rate",
+        "importance": 0.02147452924225809
+      },
+      {
+        "feature": "aspect_ratio_var_coef",
+        "importance": 0.02107516906582091
+      },
+      {
+        "feature": "norm_std_jerk",
+        "importance": 0.017107516325278172
+      },
+      {
+        "feature": "std_turn_rate",
+        "importance": 0.015106258852763106
+      },
+      {
+        "feature": "mean_area_change_rate",
+        "importance": 0.01479808078415399
+      },
+      {
+        "feature": "flight_direction_consistency",
+        "importance": 0.013070510400010317
+      },
+      {
+        "feature": "hover_fraction",
+        "importance": 0.003799033731652214
+      },
+      {
+        "feature": "heading_entropy",
+        "importance": 0.0014084866861203509
+      }
+    ]
+  },
+  "cross_dataset_lat_to_sv": {
+    "accuracy": 0.40607718018839256,
+    "macro_f1": 0.3976000514330561,
+    "precision": 0.5231865060657801,
+    "recall": 0.5170900362038183,
+    "roc_auc": 0.6422151499892397,
+    "bird_precision": 0.3279647496771253,
+    "bird_recall": 0.8232265446224256,
+    "bird_f1": 0.4690606834356495,
+    "drone_precision": 0.718408262454435,
+    "drone_recall": 0.21095352778521095,
+    "drone_f1": 0.32613941943046265,
+    "confusion_matrix": [
+      [
+        4317,
+        927
+      ],
+      [
+        8846,
+        2365
+      ]
+    ],
+    "sample_count_test": 16455,
+    "max_depth": 16,
+    "feature_importances": [
+      {
+        "feature": "norm_mean_jerk",
+        "importance": 0.20190997287040757
+      },
+      {
+        "feature": "norm_mean_accel",
+        "importance": 0.200104716434522
+      },
+      {
+        "feature": "norm_max_accel",
+        "importance": 0.11210466543850008
+      },
+      {
+        "feature": "norm_std_speed",
+        "importance": 0.09142026272115303
+      },
+      {
+        "feature": "norm_std_jerk",
+        "importance": 0.0628840594911881
+      },
+      {
+        "feature": "norm_std_accel",
+        "importance": 0.06235494081498313
+      },
+      {
+        "feature": "tortuosity_straightness",
+        "importance": 0.045041574711216004
+      },
+      {
+        "feature": "std_area_change_rate",
+        "importance": 0.038033425550906205
+      },
+      {
+        "feature": "max_turn_rate",
+        "importance": 0.026294863576770442
+      },
+      {
+        "feature": "flight_direction_consistency",
+        "importance": 0.02624433828209066
+      },
+      {
+        "feature": "mean_turn_rate",
+        "importance": 0.022932575024667286
+      },
+      {
+        "feature": "norm_speed_cv",
+        "importance": 0.019073831846343977
+      },
+      {
+        "feature": "std_turn_rate",
+        "importance": 0.018564834694646166
+      },
+      {
+        "feature": "aspect_ratio_var_coef",
+        "importance": 0.01794492197491982
+      },
+      {
+        "feature": "mean_area_change_rate",
+        "importance": 0.015308586958588765
+      },
+      {
+        "feature": "norm_min_speed",
+        "importance": 0.01343371569386049
+      },
+      {
+        "feature": "norm_max_speed",
+        "importance": 0.00883195894654994
+      },
+      {
+        "feature": "norm_mean_speed",
+        "importance": 0.006869103607704791
+      },
+      {
+        "feature": "vertical_to_horizontal_ratio",
+        "importance": 0.004927750377493624
+      },
+      {
+        "feature": "heading_entropy",
+        "importance": 0.0037211100804186766
+      },
+      {
+        "feature": "hover_fraction",
+        "importance": 0.0019987909030694706
+      }
+    ]
+  }
+}

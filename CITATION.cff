@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Lightweight Visual-Kinematic Late Fusion for Multi-Spectral Bird-Drone Recognition"
+message: "If you use this codebase, split manifests, or kinematic feature pipeline in your research, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Ammar
+    family-names: Okla
+repository-code: "https://github.com/AmmarOkla12772/bird-drone-multimodal-fusion"
+url: "https://github.com/AmmarOkla12772/bird-drone-multimodal-fusion"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-03"
+keywords:
+  - bird-drone-classification
+  - multimodal-fusion
+  - computer-vision
+  - dinov2
+  - kinematics
+  - thermal-infrared
+  - pattern-recognition

@@ -1,0 +1,2935 @@
+{
+  "primary_visual_backbone": "DINOv2_MLP",
+  "fusion_models": {
+    "DINOv2_MLP": {
+      "best_visual_weight": 0.7,
+      "best_macro_f1": 0.9443106450776242,
+      "best_accuracy": 0.9461077844311377,
+      "best_precision": 0.9488646990610855,
+      "best_recall": 0.9409473413442104,
+      "best_roc_auc": 0.9907948407011355,
+      "best_confusion_matrix": [
+        [
+          256,
+          26
+        ],
+        [
+          10,
+          376
+        ]
+      ],
+      "best_metrics": {
+        "visual_weight": 0.7,
+        "motion_weight": 0.3,
+        "accuracy": 0.9461077844311377,
+        "macro_f1": 0.9443106450776242,
+        "precision": 0.9488646990610855,
+        "recall": 0.9409473413442104,
+        "roc_auc": 0.9907948407011355,
+        "bird_precision": 0.9624060150375939,
+        "bird_recall": 0.9078014184397163,
+        "bird_f1": 0.9343065693430657,
+        "drone_precision": 0.9353233830845771,
+        "drone_recall": 0.9740932642487047,
+        "drone_f1": 0.9543147208121827,
+        "confusion_matrix": [
+          [
+            256,
+            26
+          ],
+          [
+            10,
+            376
+          ]
+        ]
+      },
+      "equal_weight_metrics": {
+        "visual_weight": 0.5,
+        "motion_weight": 0.5,
+        "accuracy": 0.9520958083832335,
+        "macro_f1": 0.9503862150920974,
+        "precision": 0.9565299138871131,
+        "recall": 0.9461286884944695,
+        "roc_auc": 0.9901609524859442,
+        "bird_precision": 0.9770992366412213,
+        "bird_recall": 0.9078014184397163,
+        "bird_f1": 0.9411764705882353,
+        "drone_precision": 0.9359605911330049,
+        "drone_recall": 0.9844559585492227,
+        "drone_f1": 0.9595959595959596,
+        "confusion_matrix": [
+          [
+            256,
+            26
+          ],
+          [
+            6,
+            380
+          ]
+        ]
+      },
+      "pure_visual_metrics": {
+        "visual_weight": 1.0,
+        "motion_weight": 0.0,
+        "accuracy": 0.9416167664670658,
+        "macro_f1": 0.9396361765871223,
+        "precision": 0.9445058289245751,
+        "recall": 0.9361059052658656,
+        "roc_auc": 0.9873865431962666,
+        "bird_precision": 0.9584905660377359,
+        "bird_recall": 0.900709219858156,
+        "bird_f1": 0.9287020109689214,
+        "drone_precision": 0.9305210918114144,
+        "drone_recall": 0.9715025906735751,
+        "drone_f1": 0.9505703422053232,
+        "confusion_matrix": [
+          [
+            254,
+            28
+          ],
+          [
+            11,
+            375
+          ]
+        ]
+      },
+      "pure_motion_metrics": {
+        "visual_weight": 0.0,
+        "motion_weight": 1.0,
+        "accuracy": 0.874251497005988,
+        "macro_f1": 0.8675741756426353,
+        "precision": 0.884514281230383,
+        "recall": 0.8601403740859148,
+        "roc_auc": 0.9320269724028958,
+        "bird_precision": 0.9194915254237288,
+        "bird_recall": 0.7695035460992907,
+        "bird_f1": 0.8378378378378378,
+        "drone_precision": 0.8495370370370371,
+        "drone_recall": 0.9507772020725389,
+        "drone_f1": 0.8973105134474327,
+        "confusion_matrix": [
+          [
+            217,
+            65
+          ],
+          [
+            19,
+            367
+          ]
+        ]
+      },
+      "pure_visual_accuracy": 0.9416167664670658,
+      "pure_motion_accuracy": 0.874251497005988,
+      "val_sweep_table": [
+        {
+          "visual_weight": 0.0,
+          "motion_weight": 1.0,
+          "accuracy": 0.9051851851851852,
+          "macro_f1": 0.9005982512655315,
+          "precision": 0.9041338728838728,
+          "recall": 0.8977110810712068,
+          "roc_auc": 0.9512622849000767,
+          "bird_precision": 0.8996138996138996,
+          "bird_recall": 0.8597785977859779,
+          "bird_f1": 0.879245283018868,
+          "drone_precision": 0.9086538461538461,
+          "drone_recall": 0.9356435643564357,
+          "drone_f1": 0.9219512195121952,
+          "confusion_matrix": [
+            [
+              233,
+              38
+            ],
+            [
+              26,
+              378
+            ]
+          ],
+          "brier_score": 0.07411209718951411,
+          "log_loss": 0.2723002160671493
+        },
+        {
+          "visual_weight": 0.1,
+          "motion_weight": 0.9,
+          "accuracy": 0.917037037037037,
+          "macro_f1": 0.9130234698573401,
+          "precision": 0.9166635729135728,
+          "recall": 0.9100416499214496,
+          "roc_auc": 0.9699956157977423,
+          "bird_precision": 0.915057915057915,
+          "bird_recall": 0.8745387453874539,
+          "bird_f1": 0.8943396226415095,
+          "drone_precision": 0.9182692307692307,
+          "drone_recall": 0.9455445544554455,
+          "drone_f1": 0.9317073170731708,
+          "confusion_matrix": [
+            [
+              237,
+              34
+            ],
+            [
+              22,
+              382
+            ]
+          ],
+          "brier_score": 0.06339087488936933,
+          "log_loss": 0.2150590804505976
+        },
+        {
+          "visual_weight": 0.2,
+          "motion_weight": 0.8,
+          "accuracy": 0.9318518518518518,
+          "macro_f1": 0.9285549930971008,
+          "precision": 0.932325697950698,
+          "recall": 0.9254548609842534,
+          "roc_auc": 0.9785996127288006,
+          "bird_precision": 0.9343629343629344,
+          "bird_recall": 0.8929889298892989,
+          "bird_f1": 0.9132075471698113,
+          "drone_precision": 0.9302884615384616,
+          "drone_recall": 0.9579207920792079,
+          "drone_f1": 0.9439024390243902,
+          "confusion_matrix": [
+            [
+              242,
+              29
+            ],
+            [
+              17,
+              387
+            ]
+          ],
+          "brier_score": 0.05470506270797698,
+          "log_loss": 0.1892590580940776
+        },
+        {
+          "visual_weight": 0.3,
+          "motion_weight": 0.7,
+          "accuracy": 0.9392592592592592,
+          "macro_f1": 0.9364466622728557,
+          "precision": 0.9391993050292959,
+          "recall": 0.9340725585473677,
+          "roc_auc": 0.9839245917211648,
+          "bird_precision": 0.9389312977099237,
+          "bird_recall": 0.9077490774907749,
+          "bird_f1": 0.9230769230769231,
+          "drone_precision": 0.9394673123486683,
+          "drone_recall": 0.9603960396039604,
+          "drone_f1": 0.9498164014687882,
+          "confusion_matrix": [
+            [
+              246,
+              25
+            ],
+            [
+              16,
+              388
+            ]
+          ],
+          "brier_score": 0.048054660645335597,
+          "log_loss": 0.17159255706190754
+        },
+        {
+          "visual_weight": 0.4,
+          "motion_weight": 0.6,
+          "accuracy": 0.9481481481481482,
+          "macro_f1": 0.945603245615449,
+          "precision": 0.9499051921253695,
+          "recall": 0.9421056958094334,
+          "roc_auc": 0.9875506923386066,
+          "bird_precision": 0.9573643410852714,
+          "bird_recall": 0.9114391143911439,
+          "bird_f1": 0.9338374291115312,
+          "drone_precision": 0.9424460431654677,
+          "drone_recall": 0.9727722772277227,
+          "drone_f1": 0.9573690621193667,
+          "confusion_matrix": [
+            [
+              247,
+              24
+            ],
+            [
+              11,
+              393
+            ]
+          ],
+          "brier_score": 0.043439668701445146,
+          "log_loss": 0.15881574067872814
+        },
+        {
+          "visual_weight": 0.5,
+          "motion_weight": 0.5,
+          "accuracy": 0.9585185185185185,
+          "macro_f1": 0.9563332902057187,
+          "precision": 0.9628673922409756,
+          "recall": 0.9513764568338753,
+          "roc_auc": 0.9891399656570823,
+          "bird_precision": 0.9802371541501976,
+          "bird_recall": 0.915129151291513,
+          "bird_f1": 0.9465648854961832,
+          "drone_precision": 0.9454976303317536,
+          "drone_recall": 0.9876237623762376,
+          "drone_f1": 0.9661016949152542,
+          "confusion_matrix": [
+            [
+              248,
+              23
+            ],
+            [
+              5,
+              399
+            ]
+          ],
+          "brier_score": 0.04086008687630565,
+          "log_loss": 0.14989146689340646
+        },
+        {
+          "visual_weight": 0.6,
+          "motion_weight": 0.4,
+          "accuracy": 0.9362962962962963,
+          "macro_f1": 0.9327017382775818,
+          "precision": 0.9411970234947495,
+          "recall": 0.9267381535201491,
+          "roc_auc": 0.9885736728654415,
+          "bird_precision": 0.9596774193548387,
+          "bird_recall": 0.8782287822878229,
+          "bird_f1": 0.9171483622350675,
+          "drone_precision": 0.9227166276346604,
+          "drone_recall": 0.9752475247524752,
+          "drone_f1": 0.9482551143200962,
+          "confusion_matrix": [
+            [
+              238,
+              33
+            ],
+            [
+              10,
+              394
+            ]
+          ],
+          "brier_score": 0.040315915169917116,
+          "log_loss": 0.14464398419874813
+        },
+        {
+          "visual_weight": 0.7,
+          "motion_weight": 0.3,
+          "accuracy": 0.9333333333333333,
+          "macro_f1": 0.9296726856814745,
+          "precision": 0.9371764705882353,
+          "recall": 0.9242629059953966,
+          "roc_auc": 0.9887472142048153,
+          "bird_precision": 0.952,
+          "bird_recall": 0.8782287822878229,
+          "bird_f1": 0.9136276391554703,
+          "drone_precision": 0.9223529411764706,
+          "drone_recall": 0.9702970297029703,
+          "drone_f1": 0.9457177322074789,
+          "confusion_matrix": [
+            [
+              238,
+              33
+            ],
+            [
+              12,
+              392
+            ]
+          ],
+          "brier_score": 0.04180715358227952,
+          "log_loss": 0.14360237029261644
+        },
+        {
+          "visual_weight": 0.8,
+          "motion_weight": 0.2,
+          "accuracy": 0.9333333333333333,
+          "macro_f1": 0.9296726856814745,
+          "precision": 0.9371764705882353,
+          "recall": 0.9242629059953966,
+          "roc_auc": 0.9887198129407037,
+          "bird_precision": 0.952,
+          "bird_recall": 0.8782287822878229,
+          "bird_f1": 0.9136276391554703,
+          "drone_precision": 0.9223529411764706,
+          "drone_recall": 0.9702970297029703,
+          "drone_f1": 0.9457177322074789,
+          "confusion_matrix": [
+            [
+              238,
+              33
+            ],
+            [
+              12,
+              392
+            ]
+          ],
+          "brier_score": 0.04533380211339289,
+          "log_loss": 0.14849447308246994
+        },
+        {
+          "visual_weight": 0.9,
+          "motion_weight": 0.1,
+          "accuracy": 0.9362962962962963,
+          "macro_f1": 0.9328934317640067,
+          "precision": 0.939547450185748,
+          "recall": 0.9279529428957656,
+          "roc_auc": 0.9888111504877425,
+          "bird_precision": 0.9523809523809523,
+          "bird_recall": 0.8856088560885609,
+          "bird_f1": 0.9177820267686424,
+          "drone_precision": 0.9267139479905437,
+          "drone_recall": 0.9702970297029703,
+          "drone_f1": 0.9480048367593712,
+          "confusion_matrix": [
+            [
+              240,
+              31
+            ],
+            [
+              12,
+              392
+            ]
+          ],
+          "brier_score": 0.05089586076325721,
+          "log_loss": 0.16487516042679248
+        },
+        {
+          "visual_weight": 1.0,
+          "motion_weight": 0.0,
+          "accuracy": 0.9377777777777778,
+          "macro_f1": 0.9344999353085781,
+          "precision": 0.9407395612835547,
+          "recall": 0.92979796134595,
+          "roc_auc": 0.9866464506229221,
+          "bird_precision": 0.9525691699604744,
+          "bird_recall": 0.8892988929889298,
+          "bird_f1": 0.9198473282442748,
+          "drone_precision": 0.9289099526066351,
+          "drone_recall": 0.9702970297029703,
+          "drone_f1": 0.9491525423728814,
+          "confusion_matrix": [
+            [
+              241,
+              30
+            ],
+            [
+              12,
+              392
+            ]
+          ],
+          "brier_score": 0.05849332953226828,
+          "log_loss": 0.28194246753982466
+        }
+      ],
+      "sweep_table": [
+        {
+          "visual_weight": 0.0,
+          "motion_weight": 1.0,
+          "accuracy": 0.874251497005988,
+          "macro_f1": 0.8675741756426353,
+          "precision": 0.884514281230383,
+          "recall": 0.8601403740859148,
+          "roc_auc": 0.9320269724028958,
+          "bird_precision": 0.9194915254237288,
+          "bird_recall": 0.7695035460992907,
+          "bird_f1": 0.8378378378378378,
+          "drone_precision": 0.8495370370370371,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.8973105134474327,
+          "confusion_matrix": [
+            [
+              217,
+              65
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.1,
+          "motion_weight": 0.9,
+          "accuracy": 0.8802395209580839,
+          "macro_f1": 0.8742315983695295,
+          "precision": 0.8891549844236759,
+          "recall": 0.8672325726674751,
+          "roc_auc": 0.9606621835152317,
+          "bird_precision": 0.9208333333333333,
+          "bird_recall": 0.7836879432624113,
+          "bird_f1": 0.8467432950191571,
+          "drone_precision": 0.8574766355140186,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.9017199017199017,
+          "confusion_matrix": [
+            [
+              221,
+              61
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.2,
+          "motion_weight": 0.8,
+          "accuracy": 0.8892215568862275,
+          "macro_f1": 0.8838228105140451,
+          "precision": 0.8979746246071469,
+          "recall": 0.876915444824165,
+          "roc_auc": 0.9732480799617829,
+          "bird_precision": 0.9297520661157025,
+          "bird_recall": 0.7978723404255319,
+          "bird_f1": 0.8587786259541985,
+          "drone_precision": 0.8661971830985915,
+          "drone_recall": 0.9559585492227979,
+          "drone_f1": 0.9088669950738916,
+          "confusion_matrix": [
+            [
+              225,
+              57
+            ],
+            [
+              17,
+              369
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.3,
+          "motion_weight": 0.7,
+          "accuracy": 0.8907185628742516,
+          "macro_f1": 0.8854700252480769,
+          "precision": 0.8991382231905107,
+          "recall": 0.878688494469555,
+          "roc_auc": 0.9811579024730827,
+          "bird_precision": 0.9300411522633745,
+          "bird_recall": 0.8014184397163121,
+          "bird_f1": 0.8609523809523809,
+          "drone_precision": 0.8682352941176471,
+          "drone_recall": 0.9559585492227979,
+          "drone_f1": 0.9099876695437731,
+          "confusion_matrix": [
+            [
+              226,
+              56
+            ],
+            [
+              17,
+              369
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.4,
+          "motion_weight": 0.6,
+          "accuracy": 0.907185628742515,
+          "macro_f1": 0.90329419895953,
+          "precision": 0.9129655067155067,
+          "recall": 0.8977143277110204,
+          "roc_auc": 0.9849704185499577,
+          "bird_precision": 0.9365079365079365,
+          "bird_recall": 0.8368794326241135,
+          "bird_f1": 0.8838951310861424,
+          "drone_precision": 0.8894230769230769,
+          "drone_recall": 0.9585492227979274,
+          "drone_f1": 0.9226932668329177,
+          "confusion_matrix": [
+            [
+              236,
+              46
+            ],
+            [
+              16,
+              370
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.5,
+          "motion_weight": 0.5,
+          "accuracy": 0.9520958083832335,
+          "macro_f1": 0.9503862150920974,
+          "precision": 0.9565299138871131,
+          "recall": 0.9461286884944695,
+          "roc_auc": 0.9901609524859442,
+          "bird_precision": 0.9770992366412213,
+          "bird_recall": 0.9078014184397163,
+          "bird_f1": 0.9411764705882353,
+          "drone_precision": 0.9359605911330049,
+          "drone_recall": 0.9844559585492227,
+          "drone_f1": 0.9595959595959596,
+          "confusion_matrix": [
+            [
+              256,
+              26
+            ],
+            [
+              6,
+              380
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.6,
+          "motion_weight": 0.4,
+          "accuracy": 0.9446107784431138,
+          "macro_f1": 0.9427317572749622,
+          "precision": 0.9476333161664872,
+          "recall": 0.9391742916988204,
+          "roc_auc": 0.9906386653437695,
+          "bird_precision": 0.9622641509433962,
+          "bird_recall": 0.9042553191489362,
+          "bird_f1": 0.9323583180987203,
+          "drone_precision": 0.9330024813895782,
+          "drone_recall": 0.9740932642487047,
+          "drone_f1": 0.9531051964512041,
+          "confusion_matrix": [
+            [
+              255,
+              27
+            ],
+            [
+              10,
+              376
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.7,
+          "motion_weight": 0.3,
+          "accuracy": 0.9461077844311377,
+          "macro_f1": 0.9443106450776242,
+          "precision": 0.9488646990610855,
+          "recall": 0.9409473413442104,
+          "roc_auc": 0.9907948407011355,
+          "bird_precision": 0.9624060150375939,
+          "bird_recall": 0.9078014184397163,
+          "bird_f1": 0.9343065693430657,
+          "drone_precision": 0.9353233830845771,
+          "drone_recall": 0.9740932642487047,
+          "drone_f1": 0.9543147208121827,
+          "confusion_matrix": [
+            [
+              256,
+              26
+            ],
+            [
+              10,
+              376
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.8,
+          "motion_weight": 0.2,
+          "accuracy": 0.9446107784431138,
+          "macro_f1": 0.9427317572749622,
+          "precision": 0.9476333161664872,
+          "recall": 0.9391742916988204,
+          "roc_auc": 0.9909877632014111,
+          "bird_precision": 0.9622641509433962,
+          "bird_recall": 0.9042553191489362,
+          "bird_f1": 0.9323583180987203,
+          "drone_precision": 0.9330024813895782,
+          "drone_recall": 0.9740932642487047,
+          "drone_f1": 0.9531051964512041,
+          "confusion_matrix": [
+            [
+              255,
+              27
+            ],
+            [
+              10,
+              376
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.9,
+          "motion_weight": 0.1,
+          "accuracy": 0.9431137724550899,
+          "macro_f1": 0.9412167920263812,
+          "precision": 0.945741218718438,
+          "recall": 0.9378789549112556,
+          "roc_auc": 0.9910980046301401,
+          "bird_precision": 0.9586466165413534,
+          "bird_recall": 0.9042553191489362,
+          "bird_f1": 0.9306569343065694,
+          "drone_precision": 0.9328358208955224,
+          "drone_recall": 0.9715025906735751,
+          "drone_f1": 0.9517766497461929,
+          "confusion_matrix": [
+            [
+              255,
+              27
+            ],
+            [
+              11,
+              375
+            ]
+          ]
+        },
+        {
+          "visual_weight": 1.0,
+          "motion_weight": 0.0,
+          "accuracy": 0.9416167664670658,
+          "macro_f1": 0.9396361765871223,
+          "precision": 0.9445058289245751,
+          "recall": 0.9361059052658656,
+          "roc_auc": 0.9873865431962666,
+          "bird_precision": 0.9584905660377359,
+          "bird_recall": 0.900709219858156,
+          "bird_f1": 0.9287020109689214,
+          "drone_precision": 0.9305210918114144,
+          "drone_recall": 0.9715025906735751,
+          "drone_f1": 0.9505703422053232,
+          "confusion_matrix": [
+            [
+              254,
+              28
+            ],
+            [
+              11,
+              375
+            ]
+          ]
+        }
+      ],
+      "sample_count": 668,
+      "val_sample_count": 675
+    },
+    "DINOv2_SVM": {
+      "best_visual_weight": 0.4,
+      "best_macro_f1": 0.8738801672787002,
+      "best_accuracy": 0.8802395209580839,
+      "best_precision": 0.8910663841807909,
+      "best_recall": 0.8662771469518245,
+      "best_roc_auc": 0.9821225149744608,
+      "best_confusion_matrix": [
+        [
+          219,
+          63
+        ],
+        [
+          17,
+          369
+        ]
+      ],
+      "best_metrics": {
+        "visual_weight": 0.4,
+        "motion_weight": 0.6,
+        "accuracy": 0.8802395209580839,
+        "macro_f1": 0.8738801672787002,
+        "precision": 0.8910663841807909,
+        "recall": 0.8662771469518245,
+        "roc_auc": 0.9821225149744608,
+        "bird_precision": 0.9279661016949152,
+        "bird_recall": 0.776595744680851,
+        "bird_f1": 0.8455598455598455,
+        "drone_precision": 0.8541666666666666,
+        "drone_recall": 0.9559585492227979,
+        "drone_f1": 0.902200488997555,
+        "confusion_matrix": [
+          [
+            219,
+            63
+          ],
+          [
+            17,
+            369
+          ]
+        ]
+      },
+      "equal_weight_metrics": {
+        "visual_weight": 0.5,
+        "motion_weight": 0.5,
+        "accuracy": 0.8937125748502994,
+        "macro_f1": 0.8884569342825359,
+        "precision": 0.9033058975579893,
+        "recall": 0.8812791680446845,
+        "roc_auc": 0.9853378899790541,
+        "bird_precision": 0.9377593360995851,
+        "bird_recall": 0.8014184397163121,
+        "bird_f1": 0.864244741873805,
+        "drone_precision": 0.8688524590163934,
+        "drone_recall": 0.961139896373057,
+        "drone_f1": 0.9126691266912669,
+        "confusion_matrix": [
+          [
+            226,
+            56
+          ],
+          [
+            15,
+            371
+          ]
+        ]
+      },
+      "pure_visual_metrics": {
+        "visual_weight": 1.0,
+        "motion_weight": 0.0,
+        "accuracy": 0.9176646706586826,
+        "macro_f1": 0.9141586779408363,
+        "precision": 0.9245368645322786,
+        "recall": 0.9082148237974497,
+        "roc_auc": 0.9796788299709698,
+        "bird_precision": 0.952191235059761,
+        "bird_recall": 0.8475177304964538,
+        "bird_f1": 0.8968105065666041,
+        "drone_precision": 0.8968824940047961,
+        "drone_recall": 0.9689119170984456,
+        "drone_f1": 0.9315068493150684,
+        "confusion_matrix": [
+          [
+            239,
+            43
+          ],
+          [
+            12,
+            374
+          ]
+        ]
+      },
+      "pure_motion_metrics": {
+        "visual_weight": 0.0,
+        "motion_weight": 1.0,
+        "accuracy": 0.874251497005988,
+        "macro_f1": 0.8675741756426353,
+        "precision": 0.884514281230383,
+        "recall": 0.8601403740859148,
+        "roc_auc": 0.9320269724028958,
+        "bird_precision": 0.9194915254237288,
+        "bird_recall": 0.7695035460992907,
+        "bird_f1": 0.8378378378378378,
+        "drone_precision": 0.8495370370370371,
+        "drone_recall": 0.9507772020725389,
+        "drone_f1": 0.8973105134474327,
+        "confusion_matrix": [
+          [
+            217,
+            65
+          ],
+          [
+            19,
+            367
+          ]
+        ]
+      },
+      "pure_visual_accuracy": 0.9176646706586826,
+      "pure_motion_accuracy": 0.874251497005988,
+      "val_sweep_table": [
+        {
+          "visual_weight": 0.0,
+          "motion_weight": 1.0,
+          "accuracy": 0.9051851851851852,
+          "macro_f1": 0.9005982512655315,
+          "precision": 0.9041338728838728,
+          "recall": 0.8977110810712068,
+          "roc_auc": 0.9512622849000767,
+          "bird_precision": 0.8996138996138996,
+          "bird_recall": 0.8597785977859779,
+          "bird_f1": 0.879245283018868,
+          "drone_precision": 0.9086538461538461,
+          "drone_recall": 0.9356435643564357,
+          "drone_f1": 0.9219512195121952,
+          "confusion_matrix": [
+            [
+              233,
+              38
+            ],
+            [
+              26,
+              378
+            ]
+          ],
+          "brier_score": 0.07411209718951411,
+          "log_loss": 0.2723002160671493
+        },
+        {
+          "visual_weight": 0.1,
+          "motion_weight": 0.9,
+          "accuracy": 0.9125925925925926,
+          "macro_f1": 0.9084249084249084,
+          "precision": 0.9116774791473586,
+          "recall": 0.9057213839465127,
+          "roc_auc": 0.9682236673851887,
+          "bird_precision": 0.9076923076923077,
+          "bird_recall": 0.8708487084870848,
+          "bird_f1": 0.8888888888888888,
+          "drone_precision": 0.9156626506024096,
+          "drone_recall": 0.9405940594059405,
+          "drone_f1": 0.927960927960928,
+          "confusion_matrix": [
+            [
+              236,
+              35
+            ],
+            [
+              24,
+              380
+            ]
+          ],
+          "brier_score": 0.06682355954578596,
+          "log_loss": 0.22795144054704156
+        },
+        {
+          "visual_weight": 0.2,
+          "motion_weight": 0.8,
+          "accuracy": 0.92,
+          "macro_f1": 0.9160169210351692,
+          "precision": 0.9204196377040941,
+          "recall": 0.9125168974462021,
+          "roc_auc": 0.9767271930145044,
+          "bird_precision": 0.9221789883268483,
+          "bird_recall": 0.8745387453874539,
+          "bird_f1": 0.8977272727272727,
+          "drone_precision": 0.9186602870813397,
+          "drone_recall": 0.9504950495049505,
+          "drone_f1": 0.9343065693430657,
+          "confusion_matrix": [
+            [
+              237,
+              34
+            ],
+            [
+              20,
+              384
+            ]
+          ],
+          "brier_score": 0.061083590272877096,
+          "log_loss": 0.21386497045687736
+        },
+        {
+          "visual_weight": 0.3,
+          "motion_weight": 0.7,
+          "accuracy": 0.9259259259259259,
+          "macro_f1": 0.9223423838011965,
+          "precision": 0.926060847935848,
+          "recall": 0.9192895765591319,
+          "roc_auc": 0.9823170508932811,
+          "bird_precision": 0.9266409266409267,
+          "bird_recall": 0.8856088560885609,
+          "bird_f1": 0.9056603773584906,
+          "drone_precision": 0.9254807692307693,
+          "drone_recall": 0.9529702970297029,
+          "drone_f1": 0.9390243902439024,
+          "confusion_matrix": [
+            [
+              240,
+              31
+            ],
+            [
+              19,
+              385
+            ]
+          ],
+          "brier_score": 0.05689218937075343,
+          "log_loss": 0.20752225676412706
+        },
+        {
+          "visual_weight": 0.4,
+          "motion_weight": 0.6,
+          "accuracy": 0.9377777777777778,
+          "macro_f1": 0.934767602393005,
+          "precision": 0.938590547965548,
+          "recall": 0.9316201454093749,
+          "roc_auc": 0.9864089730006211,
+          "bird_precision": 0.9420849420849421,
+          "bird_recall": 0.9003690036900369,
+          "bird_f1": 0.9207547169811321,
+          "drone_precision": 0.9350961538461539,
+          "drone_recall": 0.9628712871287128,
+          "drone_f1": 0.948780487804878,
+          "confusion_matrix": [
+            [
+              244,
+              27
+            ],
+            [
+              15,
+              389
+            ]
+          ],
+          "brier_score": 0.054249356839414946,
+          "log_loss": 0.20555606571734852
+        },
+        {
+          "visual_weight": 0.5,
+          "motion_weight": 0.5,
+          "accuracy": 0.9496296296296296,
+          "macro_f1": 0.9471928209848136,
+          "precision": 0.951120247995248,
+          "recall": 0.9439507142596179,
+          "roc_auc": 0.9897336597128348,
+          "bird_precision": 0.9575289575289575,
+          "bird_recall": 0.915129151291513,
+          "bird_f1": 0.9358490566037736,
+          "drone_precision": 0.9447115384615384,
+          "drone_recall": 0.9727722772277227,
+          "drone_f1": 0.9585365853658536,
+          "confusion_matrix": [
+            [
+              248,
+              23
+            ],
+            [
+              11,
+              393
+            ]
+          ],
+          "brier_score": 0.05315509267886166,
+          "log_loss": 0.20671698940946995
+        },
+        {
+          "visual_weight": 0.6,
+          "motion_weight": 0.4,
+          "accuracy": 0.9525925925925925,
+          "macro_f1": 0.9499536607970342,
+          "precision": 0.9582696985123593,
+          "recall": 0.9439963830331373,
+          "roc_auc": 0.9918252895400241,
+          "bird_precision": 0.9799196787148594,
+          "bird_recall": 0.9003690036900369,
+          "bird_f1": 0.9384615384615385,
+          "drone_precision": 0.9366197183098591,
+          "drone_recall": 0.9876237623762376,
+          "drone_f1": 0.9614457831325302,
+          "confusion_matrix": [
+            [
+              244,
+              27
+            ],
+            [
+              5,
+              399
+            ]
+          ],
+          "brier_score": 0.053609396889093566,
+          "log_loss": 0.2104411426754015
+        },
+        {
+          "visual_weight": 0.7,
+          "motion_weight": 0.3,
+          "accuracy": 0.9466666666666667,
+          "macro_f1": 0.9432773109243697,
+          "precision": 0.9568250738935166,
+          "recall": 0.9347941251689744,
+          "roc_auc": 0.9925194548975194,
+          "bird_precision": 0.9916317991631799,
+          "bird_recall": 0.8745387453874539,
+          "bird_f1": 0.9294117647058824,
+          "drone_precision": 0.9220183486238532,
+          "drone_recall": 0.995049504950495,
+          "drone_f1": 0.9571428571428572,
+          "confusion_matrix": [
+            [
+              237,
+              34
+            ],
+            [
+              2,
+              402
+            ]
+          ],
+          "brier_score": 0.05561226947011067,
+          "log_loss": 0.21648656238663702
+        },
+        {
+          "visual_weight": 0.8,
+          "motion_weight": 0.2,
+          "accuracy": 0.9348148148148148,
+          "macro_f1": 0.9305646473525726,
+          "precision": 0.9449309288480434,
+          "recall": 0.9218561616309232,
+          "roc_auc": 0.9902086149574367,
+          "bird_precision": 0.9789029535864979,
+          "bird_recall": 0.8560885608856088,
+          "bird_f1": 0.9133858267716536,
+          "drone_precision": 0.910958904109589,
+          "drone_recall": 0.9876237623762376,
+          "drone_f1": 0.9477434679334917,
+          "confusion_matrix": [
+            [
+              232,
+              39
+            ],
+            [
+              5,
+              399
+            ]
+          ],
+          "brier_score": 0.059163710421912985,
+          "log_loss": 0.2248166193478273
+        },
+        {
+          "visual_weight": 0.9,
+          "motion_weight": 0.1,
+          "accuracy": 0.92,
+          "macro_f1": 0.9145136778115501,
+          "precision": 0.9307964189307285,
+          "recall": 0.905228161192503,
+          "roc_auc": 0.9856143363413832,
+          "bird_precision": 0.9656652360515021,
+          "bird_recall": 0.8302583025830258,
+          "bird_f1": 0.8928571428571429,
+          "drone_precision": 0.8959276018099548,
+          "drone_recall": 0.9801980198019802,
+          "drone_f1": 0.9361702127659575,
+          "confusion_matrix": [
+            [
+              225,
+              46
+            ],
+            [
+              8,
+              396
+            ]
+          ],
+          "brier_score": 0.06426371974450047,
+          "log_loss": 0.23557934463226876
+        },
+        {
+          "visual_weight": 1.0,
+          "motion_weight": 0.0,
+          "accuracy": 0.9051851851851852,
+          "macro_f1": 0.8988442013375044,
+          "precision": 0.913394584139265,
+          "recall": 0.8904223448175075,
+          "roc_auc": 0.9790654342186987,
+          "bird_precision": 0.9404255319148936,
+          "bird_recall": 0.8154981549815498,
+          "bird_f1": 0.8735177865612648,
+          "drone_precision": 0.8863636363636364,
+          "drone_recall": 0.9653465346534653,
+          "drone_f1": 0.9241706161137441,
+          "confusion_matrix": [
+            [
+              221,
+              50
+            ],
+            [
+              14,
+              390
+            ]
+          ],
+          "brier_score": 0.07091229743787317,
+          "log_loss": 0.2491649980147553
+        }
+      ],
+      "sweep_table": [
+        {
+          "visual_weight": 0.0,
+          "motion_weight": 1.0,
+          "accuracy": 0.874251497005988,
+          "macro_f1": 0.8675741756426353,
+          "precision": 0.884514281230383,
+          "recall": 0.8601403740859148,
+          "roc_auc": 0.9320269724028958,
+          "bird_precision": 0.9194915254237288,
+          "bird_recall": 0.7695035460992907,
+          "bird_f1": 0.8378378378378378,
+          "drone_precision": 0.8495370370370371,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.8973105134474327,
+          "confusion_matrix": [
+            [
+              217,
+              65
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.1,
+          "motion_weight": 0.9,
+          "accuracy": 0.8832335329341318,
+          "macro_f1": 0.8775429624337232,
+          "precision": 0.8914949753618128,
+          "recall": 0.8707786719582553,
+          "roc_auc": 0.9561514717230735,
+          "bird_precision": 0.9214876033057852,
+          "bird_recall": 0.7907801418439716,
+          "bird_f1": 0.851145038167939,
+          "drone_precision": 0.8615023474178404,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.9039408866995073,
+          "confusion_matrix": [
+            [
+              223,
+              59
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.2,
+          "motion_weight": 0.8,
+          "accuracy": 0.8817365269461078,
+          "macro_f1": 0.875544486973584,
+          "precision": 0.8922092670367217,
+          "recall": 0.8680501965972145,
+          "roc_auc": 0.967754382096792,
+          "bird_precision": 0.9282700421940928,
+          "bird_recall": 0.7801418439716312,
+          "bird_f1": 0.8477842003853564,
+          "drone_precision": 0.8561484918793504,
+          "drone_recall": 0.9559585492227979,
+          "drone_f1": 0.9033047735618115,
+          "confusion_matrix": [
+            [
+              220,
+              62
+            ],
+            [
+              17,
+              369
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.3,
+          "motion_weight": 0.7,
+          "accuracy": 0.8802395209580839,
+          "macro_f1": 0.8738801672787002,
+          "precision": 0.8910663841807909,
+          "recall": 0.8662771469518245,
+          "roc_auc": 0.9760041156800059,
+          "bird_precision": 0.9279661016949152,
+          "bird_recall": 0.776595744680851,
+          "bird_f1": 0.8455598455598455,
+          "drone_precision": 0.8541666666666666,
+          "drone_recall": 0.9559585492227979,
+          "drone_f1": 0.902200488997555,
+          "confusion_matrix": [
+            [
+              219,
+              63
+            ],
+            [
+              17,
+              369
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.4,
+          "motion_weight": 0.6,
+          "accuracy": 0.8802395209580839,
+          "macro_f1": 0.8738801672787002,
+          "precision": 0.8910663841807909,
+          "recall": 0.8662771469518245,
+          "roc_auc": 0.9821225149744608,
+          "bird_precision": 0.9279661016949152,
+          "bird_recall": 0.776595744680851,
+          "bird_f1": 0.8455598455598455,
+          "drone_precision": 0.8541666666666666,
+          "drone_recall": 0.9559585492227979,
+          "drone_f1": 0.902200488997555,
+          "confusion_matrix": [
+            [
+              219,
+              63
+            ],
+            [
+              17,
+              369
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.5,
+          "motion_weight": 0.5,
+          "accuracy": 0.8937125748502994,
+          "macro_f1": 0.8884569342825359,
+          "precision": 0.9033058975579893,
+          "recall": 0.8812791680446845,
+          "roc_auc": 0.9853378899790541,
+          "bird_precision": 0.9377593360995851,
+          "bird_recall": 0.8014184397163121,
+          "bird_f1": 0.864244741873805,
+          "drone_precision": 0.8688524590163934,
+          "drone_recall": 0.961139896373057,
+          "drone_f1": 0.9126691266912669,
+          "confusion_matrix": [
+            [
+              226,
+              56
+            ],
+            [
+              15,
+              371
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.6,
+          "motion_weight": 0.4,
+          "accuracy": 0.9266467065868264,
+          "macro_f1": 0.9230195743640037,
+          "precision": 0.9390080363823646,
+          "recall": 0.9150314188071877,
+          "roc_auc": 0.9893341417704773,
+          "bird_precision": 0.983402489626556,
+          "bird_recall": 0.8404255319148937,
+          "bird_f1": 0.9063097514340345,
+          "drone_precision": 0.8946135831381733,
+          "drone_recall": 0.9896373056994818,
+          "drone_f1": 0.939729397293973,
+          "confusion_matrix": [
+            [
+              237,
+              45
+            ],
+            [
+              4,
+              382
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.7,
+          "motion_weight": 0.3,
+          "accuracy": 0.9356287425149701,
+          "macro_f1": 0.9327153943635909,
+          "precision": 0.9455845442218739,
+          "recall": 0.9256697166795281,
+          "roc_auc": 0.9900782714143975,
+          "bird_precision": 0.9838056680161943,
+          "bird_recall": 0.8617021276595744,
+          "bird_f1": 0.9187145557655955,
+          "drone_precision": 0.9073634204275535,
+          "drone_recall": 0.9896373056994818,
+          "drone_f1": 0.9467162329615861,
+          "confusion_matrix": [
+            [
+              243,
+              39
+            ],
+            [
+              4,
+              382
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.8,
+          "motion_weight": 0.2,
+          "accuracy": 0.9281437125748503,
+          "macro_f1": 0.9248424842484249,
+          "precision": 0.938041844873425,
+          "recall": 0.9177598941682283,
+          "roc_auc": 0.9888931760555617,
+          "bird_precision": 0.975609756097561,
+          "bird_recall": 0.851063829787234,
+          "bird_f1": 0.9090909090909091,
+          "drone_precision": 0.9004739336492891,
+          "drone_recall": 0.9844559585492227,
+          "drone_f1": 0.9405940594059405,
+          "confusion_matrix": [
+            [
+              240,
+              42
+            ],
+            [
+              6,
+              380
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.9,
+          "motion_weight": 0.1,
+          "accuracy": 0.9221556886227545,
+          "macro_f1": 0.9187895110911607,
+          "precision": 0.9297607655502392,
+          "recall": 0.9125785470179694,
+          "roc_auc": 0.9858615367655166,
+          "bird_precision": 0.96,
+          "bird_recall": 0.851063829787234,
+          "bird_f1": 0.9022556390977443,
+          "drone_precision": 0.8995215311004785,
+          "drone_recall": 0.9740932642487047,
+          "drone_f1": 0.9353233830845771,
+          "confusion_matrix": [
+            [
+              240,
+              42
+            ],
+            [
+              10,
+              376
+            ]
+          ]
+        },
+        {
+          "visual_weight": 1.0,
+          "motion_weight": 0.0,
+          "accuracy": 0.9176646706586826,
+          "macro_f1": 0.9141586779408363,
+          "precision": 0.9245368645322786,
+          "recall": 0.9082148237974497,
+          "roc_auc": 0.9796788299709698,
+          "bird_precision": 0.952191235059761,
+          "bird_recall": 0.8475177304964538,
+          "bird_f1": 0.8968105065666041,
+          "drone_precision": 0.8968824940047961,
+          "drone_recall": 0.9689119170984456,
+          "drone_f1": 0.9315068493150684,
+          "confusion_matrix": [
+            [
+              239,
+              43
+            ],
+            [
+              12,
+              374
+            ]
+          ]
+        }
+      ],
+      "sample_count": 668,
+      "val_sample_count": 675
+    },
+    "HOG_SVM": {
+      "best_visual_weight": 0.2,
+      "best_macro_f1": 0.8740573152337858,
+      "best_accuracy": 0.8802395209580839,
+      "best_precision": 0.8900918506937658,
+      "best_recall": 0.8667548598096497,
+      "best_roc_auc": 0.9507404549296292,
+      "best_confusion_matrix": [
+        [
+          220,
+          62
+        ],
+        [
+          18,
+          368
+        ]
+      ],
+      "best_metrics": {
+        "visual_weight": 0.2,
+        "motion_weight": 0.8,
+        "accuracy": 0.8802395209580839,
+        "macro_f1": 0.8740573152337858,
+        "precision": 0.8900918506937658,
+        "recall": 0.8667548598096497,
+        "roc_auc": 0.9507404549296292,
+        "bird_precision": 0.9243697478991597,
+        "bird_recall": 0.7801418439716312,
+        "bird_f1": 0.8461538461538461,
+        "drone_precision": 0.8558139534883721,
+        "drone_recall": 0.9533678756476683,
+        "drone_f1": 0.9019607843137255,
+        "confusion_matrix": [
+          [
+            220,
+            62
+          ],
+          [
+            18,
+            368
+          ]
+        ]
+      },
+      "equal_weight_metrics": {
+        "visual_weight": 0.5,
+        "motion_weight": 0.5,
+        "accuracy": 0.8697604790419161,
+        "macro_f1": 0.8625498149308799,
+        "precision": 0.8810665482709289,
+        "recall": 0.8548212251497447,
+        "roc_auc": 0.9547183331495974,
+        "bird_precision": 0.9184549356223176,
+        "bird_recall": 0.7588652482269503,
+        "bird_f1": 0.8310679611650486,
+        "drone_precision": 0.8436781609195402,
+        "drone_recall": 0.9507772020725389,
+        "drone_f1": 0.8940316686967114,
+        "confusion_matrix": [
+          [
+            214,
+            68
+          ],
+          [
+            19,
+            367
+          ]
+        ]
+      },
+      "pure_visual_metrics": {
+        "visual_weight": 1.0,
+        "motion_weight": 0.0,
+        "accuracy": 0.7844311377245509,
+        "macro_f1": 0.7792850259281354,
+        "precision": 0.77903095657277,
+        "recall": 0.779553889685077,
+        "roc_auc": 0.8692904126704148,
+        "bird_precision": 0.7429577464788732,
+        "bird_recall": 0.74822695035461,
+        "bird_f1": 0.7455830388692579,
+        "drone_precision": 0.8151041666666666,
+        "drone_recall": 0.810880829015544,
+        "drone_f1": 0.812987012987013,
+        "confusion_matrix": [
+          [
+            211,
+            71
+          ],
+          [
+            73,
+            313
+          ]
+        ]
+      },
+      "pure_motion_metrics": {
+        "visual_weight": 0.0,
+        "motion_weight": 1.0,
+        "accuracy": 0.874251497005988,
+        "macro_f1": 0.8675741756426353,
+        "precision": 0.884514281230383,
+        "recall": 0.8601403740859148,
+        "roc_auc": 0.9320269724028958,
+        "bird_precision": 0.9194915254237288,
+        "bird_recall": 0.7695035460992907,
+        "bird_f1": 0.8378378378378378,
+        "drone_precision": 0.8495370370370371,
+        "drone_recall": 0.9507772020725389,
+        "drone_f1": 0.8973105134474327,
+        "confusion_matrix": [
+          [
+            217,
+            65
+          ],
+          [
+            19,
+            367
+          ]
+        ]
+      },
+      "pure_visual_accuracy": 0.7844311377245509,
+      "pure_motion_accuracy": 0.874251497005988,
+      "val_sweep_table": [
+        {
+          "visual_weight": 0.0,
+          "motion_weight": 1.0,
+          "accuracy": 0.9051851851851852,
+          "macro_f1": 0.9005982512655315,
+          "precision": 0.9041338728838728,
+          "recall": 0.8977110810712068,
+          "roc_auc": 0.9512622849000767,
+          "bird_precision": 0.8996138996138996,
+          "bird_recall": 0.8597785977859779,
+          "bird_f1": 0.879245283018868,
+          "drone_precision": 0.9086538461538461,
+          "drone_recall": 0.9356435643564357,
+          "drone_f1": 0.9219512195121952,
+          "confusion_matrix": [
+            [
+              233,
+              38
+            ],
+            [
+              26,
+              378
+            ]
+          ],
+          "brier_score": 0.07411209718951411,
+          "log_loss": 0.2723002160671493
+        },
+        {
+          "visual_weight": 0.1,
+          "motion_weight": 0.9,
+          "accuracy": 0.9096296296296297,
+          "macro_f1": 0.9051942280726395,
+          "precision": 0.9091238636997379,
+          "recall": 0.9020313470461436,
+          "roc_auc": 0.9616290964889846,
+          "bird_precision": 0.9069767441860465,
+          "bird_recall": 0.8634686346863468,
+          "bird_f1": 0.8846880907372401,
+          "drone_precision": 0.9112709832134293,
+          "drone_recall": 0.9405940594059405,
+          "drone_f1": 0.925700365408039,
+          "confusion_matrix": [
+            [
+              234,
+              37
+            ],
+            [
+              24,
+              380
+            ]
+          ],
+          "brier_score": 0.07034263606634078,
+          "log_loss": 0.2462902361401214
+        },
+        {
+          "visual_weight": 0.2,
+          "motion_weight": 0.8,
+          "accuracy": 0.917037037037037,
+          "macro_f1": 0.9127874783122301,
+          "precision": 0.9179271708683473,
+          "recall": 0.9088268605458332,
+          "roc_auc": 0.9664517189726353,
+          "bird_precision": 0.9215686274509803,
+          "bird_recall": 0.8671586715867159,
+          "bird_f1": 0.8935361216730038,
+          "drone_precision": 0.9142857142857143,
+          "drone_recall": 0.9504950495049505,
+          "drone_f1": 0.9320388349514563,
+          "confusion_matrix": [
+            [
+              235,
+              36
+            ],
+            [
+              20,
+              384
+            ]
+          ],
+          "brier_score": 0.06864329379860963,
+          "log_loss": 0.24620151955685476
+        },
+        {
+          "visual_weight": 0.3,
+          "motion_weight": 0.7,
+          "accuracy": 0.92,
+          "macro_f1": 0.915785631111029,
+          "precision": 0.9217728490343368,
+          "recall": 0.9113021080705856,
+          "roc_auc": 0.9703152972123781,
+          "bird_precision": 0.9288537549407114,
+          "bird_recall": 0.8671586715867159,
+          "bird_f1": 0.8969465648854962,
+          "drone_precision": 0.9146919431279621,
+          "drone_recall": 0.9554455445544554,
+          "drone_f1": 0.9346246973365617,
+          "confusion_matrix": [
+            [
+              235,
+              36
+            ],
+            [
+              18,
+              386
+            ]
+          ],
+          "brier_score": 0.06901407038628658,
+          "log_loss": 0.25338188806565054
+        },
+        {
+          "visual_weight": 0.4,
+          "motion_weight": 0.6,
+          "accuracy": 0.9185185185185185,
+          "macro_f1": 0.9140443936106911,
+          "precision": 0.9212941176470588,
+          "recall": 0.9088496949325928,
+          "roc_auc": 0.9733294362646596,
+          "bird_precision": 0.932,
+          "bird_recall": 0.8597785977859779,
+          "bird_f1": 0.8944337811900192,
+          "drone_precision": 0.9105882352941177,
+          "drone_recall": 0.9579207920792079,
+          "drone_f1": 0.9336550060313631,
+          "confusion_matrix": [
+            [
+              233,
+              38
+            ],
+            [
+              17,
+              387
+            ]
+          ],
+          "brier_score": 0.07145496582937164,
+          "log_loss": 0.2650738728699645
+        },
+        {
+          "visual_weight": 0.5,
+          "motion_weight": 0.5,
+          "accuracy": 0.9303703703703704,
+          "macro_f1": 0.926547027267318,
+          "precision": 0.9339999999999999,
+          "recall": 0.9211802637828359,
+          "roc_auc": 0.9754119323371452,
+          "bird_precision": 0.948,
+          "bird_recall": 0.8745387453874539,
+          "bird_f1": 0.9097888675623801,
+          "drone_precision": 0.92,
+          "drone_recall": 0.9678217821782178,
+          "drone_f1": 0.9433051869722557,
+          "confusion_matrix": [
+            [
+              237,
+              34
+            ],
+            [
+              13,
+              391
+            ]
+          ],
+          "brier_score": 0.0759659801278648,
+          "log_loss": 0.2803285036371196
+        },
+        {
+          "visual_weight": 0.6,
+          "motion_weight": 0.4,
+          "accuracy": 0.9244444444444444,
+          "macro_f1": 0.9200647376939171,
+          "precision": 0.9292881914833134,
+          "recall": 0.9138001899820978,
+          "roc_auc": 0.9753479960542181,
+          "bird_precision": 0.9471544715447154,
+          "bird_recall": 0.8597785977859779,
+          "bird_f1": 0.9013539651837524,
+          "drone_precision": 0.9114219114219114,
+          "drone_recall": 0.9678217821782178,
+          "drone_f1": 0.9387755102040817,
+          "confusion_matrix": [
+            [
+              233,
+              38
+            ],
+            [
+              13,
+              391
+            ]
+          ],
+          "brier_score": 0.08254711328176605,
+          "log_loss": 0.29882045342729974
+        },
+        {
+          "visual_weight": 0.7,
+          "motion_weight": 0.3,
+          "accuracy": 0.9096296296296297,
+          "macro_f1": 0.904802310176847,
+          "precision": 0.9110520094562647,
+          "recall": 0.9002091629827189,
+          "roc_auc": 0.9704523035329363,
+          "bird_precision": 0.9166666666666666,
+          "bird_recall": 0.8523985239852399,
+          "bird_f1": 0.8833652007648184,
+          "drone_precision": 0.9054373522458629,
+          "drone_recall": 0.948019801980198,
+          "drone_f1": 0.9262394195888755,
+          "confusion_matrix": [
+            [
+              231,
+              40
+            ],
+            [
+              21,
+              383
+            ]
+          ],
+          "brier_score": 0.0911983652910754,
+          "log_loss": 0.32056603960971947
+        },
+        {
+          "visual_weight": 0.8,
+          "motion_weight": 0.2,
+          "accuracy": 0.8785185185185185,
+          "macro_f1": 0.8715705746955746,
+          "precision": 0.8793796587082372,
+          "recall": 0.8663229330313105,
+          "roc_auc": 0.9580029958715428,
+          "bird_precision": 0.8825910931174089,
+          "bird_recall": 0.8044280442804428,
+          "bird_f1": 0.8416988416988417,
+          "drone_precision": 0.8761682242990654,
+          "drone_recall": 0.9282178217821783,
+          "drone_f1": 0.9014423076923077,
+          "confusion_matrix": [
+            [
+              218,
+              53
+            ],
+            [
+              29,
+              375
+            ]
+          ],
+          "brier_score": 0.10191973615579286,
+          "log_loss": 0.345875270688442
+        },
+        {
+          "visual_weight": 0.9,
+          "motion_weight": 0.1,
+          "accuracy": 0.8548148148148148,
+          "macro_f1": 0.8451051832980536,
+          "precision": 0.8579061895551258,
+          "recall": 0.8380174272039751,
+          "roc_auc": 0.9371323663731687,
+          "bird_precision": 0.8680851063829788,
+          "bird_recall": 0.7527675276752768,
+          "bird_f1": 0.8063241106719368,
+          "drone_precision": 0.8477272727272728,
+          "drone_recall": 0.9232673267326733,
+          "drone_f1": 0.8838862559241706,
+          "confusion_matrix": [
+            [
+              204,
+              67
+            ],
+            [
+              31,
+              373
+            ]
+          ],
+          "brier_score": 0.11471122587591842,
+          "log_loss": 0.37546072704398636
+        },
+        {
+          "visual_weight": 1.0,
+          "motion_weight": 0.0,
+          "accuracy": 0.8355555555555556,
+          "macro_f1": 0.8241366441258,
+          "precision": 0.8377636802366311,
+          "recall": 0.8170691607906178,
+          "roc_auc": 0.9060501991158525,
+          "bird_precision": 0.8448275862068966,
+          "bird_recall": 0.7232472324723247,
+          "bird_f1": 0.7793240556660039,
+          "drone_precision": 0.8306997742663657,
+          "drone_recall": 0.9108910891089109,
+          "drone_f1": 0.8689492325855962,
+          "confusion_matrix": [
+            [
+              196,
+              75
+            ],
+            [
+              36,
+              368
+            ]
+          ],
+          "brier_score": 0.12957283445145207,
+          "log_loss": 0.4109358323322468
+        }
+      ],
+      "sweep_table": [
+        {
+          "visual_weight": 0.0,
+          "motion_weight": 1.0,
+          "accuracy": 0.874251497005988,
+          "macro_f1": 0.8675741756426353,
+          "precision": 0.884514281230383,
+          "recall": 0.8601403740859148,
+          "roc_auc": 0.9320269724028958,
+          "bird_precision": 0.9194915254237288,
+          "bird_recall": 0.7695035460992907,
+          "bird_f1": 0.8378378378378378,
+          "drone_precision": 0.8495370370370371,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.8973105134474327,
+          "confusion_matrix": [
+            [
+              217,
+              65
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.1,
+          "motion_weight": 0.9,
+          "accuracy": 0.8802395209580839,
+          "macro_f1": 0.8742315983695295,
+          "precision": 0.8891549844236759,
+          "recall": 0.8672325726674751,
+          "roc_auc": 0.9457979642082827,
+          "bird_precision": 0.9208333333333333,
+          "bird_recall": 0.7836879432624113,
+          "bird_f1": 0.8467432950191571,
+          "drone_precision": 0.8574766355140186,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.9017199017199017,
+          "confusion_matrix": [
+            [
+              221,
+              61
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.2,
+          "motion_weight": 0.8,
+          "accuracy": 0.8802395209580839,
+          "macro_f1": 0.8740573152337858,
+          "precision": 0.8900918506937658,
+          "recall": 0.8667548598096497,
+          "roc_auc": 0.9507404549296292,
+          "bird_precision": 0.9243697478991597,
+          "bird_recall": 0.7801418439716312,
+          "bird_f1": 0.8461538461538461,
+          "drone_precision": 0.8558139534883721,
+          "drone_recall": 0.9533678756476683,
+          "drone_f1": 0.9019607843137255,
+          "confusion_matrix": [
+            [
+              220,
+              62
+            ],
+            [
+              18,
+              368
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.3,
+          "motion_weight": 0.7,
+          "accuracy": 0.874251497005988,
+          "macro_f1": 0.8673851389676688,
+          "precision": 0.8855015951790146,
+          "recall": 0.8596626612280895,
+          "roc_auc": 0.9536894131481278,
+          "bird_precision": 0.9230769230769231,
+          "bird_recall": 0.7659574468085106,
+          "bird_f1": 0.8372093023255814,
+          "drone_precision": 0.847926267281106,
+          "drone_recall": 0.9533678756476683,
+          "drone_f1": 0.8975609756097561,
+          "confusion_matrix": [
+            [
+              216,
+              66
+            ],
+            [
+              18,
+              368
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.4,
+          "motion_weight": 0.6,
+          "accuracy": 0.874251497005988,
+          "macro_f1": 0.8675741756426353,
+          "precision": 0.884514281230383,
+          "recall": 0.8601403740859148,
+          "roc_auc": 0.955554330650792,
+          "bird_precision": 0.9194915254237288,
+          "bird_recall": 0.7695035460992907,
+          "bird_f1": 0.8378378378378378,
+          "drone_precision": 0.8495370370370371,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.8973105134474327,
+          "confusion_matrix": [
+            [
+              217,
+              65
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.5,
+          "motion_weight": 0.5,
+          "accuracy": 0.8697604790419161,
+          "macro_f1": 0.8625498149308799,
+          "precision": 0.8810665482709289,
+          "recall": 0.8548212251497447,
+          "roc_auc": 0.9547183331495974,
+          "bird_precision": 0.9184549356223176,
+          "bird_recall": 0.7588652482269503,
+          "bird_f1": 0.8310679611650486,
+          "drone_precision": 0.8436781609195402,
+          "drone_recall": 0.9507772020725389,
+          "drone_f1": 0.8940316686967114,
+          "confusion_matrix": [
+            [
+              214,
+              68
+            ],
+            [
+              19,
+              367
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.6,
+          "motion_weight": 0.4,
+          "accuracy": 0.8787425149700598,
+          "macro_f1": 0.8732545800802525,
+          "precision": 0.8845576850952523,
+          "recall": 0.8673703744533863,
+          "roc_auc": 0.9498585234997978,
+          "bird_precision": 0.9068825910931174,
+          "bird_recall": 0.7943262411347518,
+          "bird_f1": 0.8468809073724007,
+          "drone_precision": 0.8622327790973872,
+          "drone_recall": 0.9404145077720207,
+          "drone_f1": 0.8996282527881041,
+          "confusion_matrix": [
+            [
+              224,
+              58
+            ],
+            [
+              23,
+              363
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.7,
+          "motion_weight": 0.3,
+          "accuracy": 0.8592814371257484,
+          "macro_f1": 0.8540901781813788,
+          "precision": 0.8596907993966818,
+          "recall": 0.8505309962150442,
+          "roc_auc": 0.9393488406276412,
+          "bird_precision": 0.8615384615384616,
+          "bird_recall": 0.7943262411347518,
+          "bird_f1": 0.8265682656826568,
+          "drone_precision": 0.8578431372549019,
+          "drone_recall": 0.9067357512953368,
+          "drone_f1": 0.8816120906801007,
+          "confusion_matrix": [
+            [
+              224,
+              58
+            ],
+            [
+              36,
+              350
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.8,
+          "motion_weight": 0.2,
+          "accuracy": 0.8368263473053892,
+          "macro_f1": 0.8318425677657455,
+          "precision": 0.8340273453112366,
+          "recall": 0.8301455186859221,
+          "roc_auc": 0.9227942527468489,
+          "bird_precision": 0.8191881918819188,
+          "bird_recall": 0.7872340425531915,
+          "bird_f1": 0.8028933092224232,
+          "drone_precision": 0.8488664987405542,
+          "drone_recall": 0.8730569948186528,
+          "drone_f1": 0.8607918263090677,
+          "confusion_matrix": [
+            [
+              222,
+              60
+            ],
+            [
+              49,
+              337
+            ]
+          ]
+        },
+        {
+          "visual_weight": 0.9,
+          "motion_weight": 0.1,
+          "accuracy": 0.8038922155688623,
+          "macro_f1": 0.7991161920503197,
+          "precision": 0.7989766417328255,
+          "recall": 0.7992595450703708,
+          "roc_auc": 0.8990831587844046,
+          "bird_precision": 0.7667844522968198,
+          "bird_recall": 0.7695035460992907,
+          "bird_f1": 0.768141592920354,
+          "drone_precision": 0.8311688311688312,
+          "drone_recall": 0.8290155440414507,
+          "drone_f1": 0.8300907911802854,
+          "confusion_matrix": [
+            [
+              217,
+              65
+            ],
+            [
+              66,
+              320
+            ]
+          ]
+        },
+        {
+          "visual_weight": 1.0,
+          "motion_weight": 0.0,
+          "accuracy": 0.7844311377245509,
+          "macro_f1": 0.7792850259281354,
+          "precision": 0.77903095657277,
+          "recall": 0.779553889685077,
+          "roc_auc": 0.8692904126704148,
+          "bird_precision": 0.7429577464788732,
+          "bird_recall": 0.74822695035461,
+          "bird_f1": 0.7455830388692579,
+          "drone_precision": 0.8151041666666666,
+          "drone_recall": 0.810880829015544,
+          "drone_f1": 0.812987012987013,
+          "confusion_matrix": [
+            [
+              211,
+              71
+            ],
+            [
+              73,
+              313
+            ]
+          ]
+        }
+      ],
+      "sample_count": 668,
+      "val_sample_count": 675
+    }
+  },
+  "physical_degradation_experiment": [
+    {
+      "condition": "Clean (128px, blur=0)",
+      "downscale_px": 128,
+      "blur_sigma": 0.0,
+      "noise_std": 0.0,
+      "hog_acc": 78.44,
+      "hog_f1": 0.7793,
+      "dinov2_mlp_acc": 94.16,
+      "dinov2_mlp_f1": 0.9396,
+      "motion_only_acc": 87.43,
+      "fused_tuned_acc": 94.61,
+      "fused_tuned_f1": 0.9443,
+      "fused_equal_acc": 95.21,
+      "fusion_gain_over_vis_acc": 0.45,
+      "fusion_gain_over_vis_f1": 0.0047
+    },
+    {
+      "condition": "Mild (32px, blur=1.0)",
+      "downscale_px": 32,
+      "blur_sigma": 1.0,
+      "noise_std": 0.0,
+      "hog_acc": 77.99,
+      "hog_f1": 0.7792,
+      "dinov2_mlp_acc": 89.97,
+      "dinov2_mlp_f1": 0.8984,
+      "motion_only_acc": 87.43,
+      "fused_tuned_acc": 90.87,
+      "fused_tuned_f1": 0.9073,
+      "fused_equal_acc": 94.16,
+      "fusion_gain_over_vis_acc": 0.9,
+      "fusion_gain_over_vis_f1": 0.0089
+    },
+    {
+      "condition": "Moderate (16px, blur=2.0)",
+      "downscale_px": 16,
+      "blur_sigma": 2.0,
+      "noise_std": 0.0,
+      "hog_acc": 74.1,
+      "hog_f1": 0.7409,
+      "dinov2_mlp_acc": 76.8,
+      "dinov2_mlp_f1": 0.768,
+      "motion_only_acc": 87.43,
+      "fused_tuned_acc": 80.09,
+      "fused_tuned_f1": 0.8008,
+      "fused_equal_acc": 88.32,
+      "fusion_gain_over_vis_acc": 3.29,
+      "fusion_gain_over_vis_f1": 0.0328
+    },
+    {
+      "condition": "Severe (8px, blur=2.5, noise=12)",
+      "downscale_px": 8,
+      "blur_sigma": 2.5,
+      "noise_std": 12.0,
+      "hog_acc": 42.22,
+      "hog_f1": 0.2968,
+      "dinov2_mlp_acc": 52.54,
+      "dinov2_mlp_f1": 0.4802,
+      "motion_only_acc": 87.43,
+      "fused_tuned_acc": 54.19,
+      "fused_tuned_f1": 0.5025,
+      "fused_equal_acc": 58.08,
+      "fusion_gain_over_vis_acc": 1.65,
+      "fusion_gain_over_vis_f1": 0.0223
+    }
+  ],
+  "svanstrom_distance_bins": [
+    {
+      "distance_bin": "CLOSE",
+      "n": 80,
+      "n_bird": 30,
+      "n_drone": 50,
+      "hog_acc": 77.5,
+      "hog_f1": 0.7094,
+      "vis_acc": 85.0,
+      "mot_acc": 85.0,
+      "fused_acc": 85.0,
+      "vis_f1": 0.8214,
+      "mot_f1": 0.8214,
+      "fused_f1": 0.8214
+    },
+    {
+      "distance_bin": "MEDIUM",
+      "n": 300,
+      "n_bird": 63,
+      "n_drone": 237,
+      "hog_acc": 84.0,
+      "hog_f1": 0.7643,
+      "vis_acc": 96.0,
+      "mot_acc": 93.0,
+      "fused_acc": 96.33,
+      "vis_f1": 0.9397,
+      "mot_f1": 0.8926,
+      "fused_f1": 0.9451
+    },
+    {
+      "distance_bin": "DISTANT",
+      "n": 178,
+      "n_bird": 99,
+      "n_drone": 79,
+      "hog_acc": 67.98,
+      "hog_f1": 0.6698,
+      "vis_acc": 92.7,
+      "mot_acc": 73.6,
+      "fused_acc": 93.26,
+      "vis_f1": 0.9263,
+      "mot_f1": 0.7353,
+      "fused_f1": 0.932
+    }
+  ],
+  "dataset_subgroups": {
+    "svanstrom": {
+      "n": 558,
+      "n_bird": 192,
+      "n_drone": 366,
+      "hog_acc": 77.96,
+      "hog_f1": 0.7549,
+      "vis_acc": 93.37,
+      "vis_f1": 0.9251,
+      "mot_acc": 85.66,
+      "mot_f1": 0.8308,
+      "fused_acc": 93.73,
+      "fused_f1": 0.9291
+    },
+    "lat_birddrone": {
+      "n": 110,
+      "n_bird": 90,
+      "n_drone": 20,
+      "hog_acc": 80.91,
+      "hog_f1": 0.6432,
+      "vis_acc": 98.18,
+      "vis_f1": 0.9706,
+      "mot_acc": 96.36,
+      "mot_f1": 0.9411,
+      "fused_acc": 99.09,
+      "fused_f1": 0.985
+    }
+  },
+  "svanstrom_only_retrained_fusion": {
+    "best_visual_weight": 0.7,
+    "best_macro_f1": 0.941293629803768,
+    "best_accuracy": 0.9480286738351255,
+    "best_precision": 0.9513545976244495,
+    "best_recall": 0.9331454918032787,
+    "best_roc_auc": 0.9870645491803278,
+    "best_confusion_matrix": [
+      [
+        170,
+        22
+      ],
+      [
+        7,
+        359
+      ]
+    ],
+    "best_metrics": {
+      "visual_weight": 0.7,
+      "motion_weight": 0.3,
+      "accuracy": 0.9480286738351255,
+      "macro_f1": 0.941293629803768,
+      "precision": 0.9513545976244495,
+      "recall": 0.9331454918032787,
+      "roc_auc": 0.9870645491803278,
+      "bird_precision": 0.96045197740113,
+      "bird_recall": 0.8854166666666666,
+      "bird_f1": 0.9214092140921409,
+      "drone_precision": 0.9422572178477691,
+      "drone_recall": 0.9808743169398907,
+      "drone_f1": 0.9611780455153949,
+      "confusion_matrix": [
+        [
+          170,
+          22
+        ],
+        [
+          7,
+          359
+        ]
+      ]
+    },
+    "equal_weight_metrics": {
+      "visual_weight": 0.5,
+      "motion_weight": 0.5,
+      "accuracy": 0.9498207885304659,
+      "macro_f1": 0.9433954061299905,
+      "precision": 0.952705499704317,
+      "recall": 0.9357496584699454,
+      "roc_auc": 0.9877476092896176,
+      "bird_precision": 0.9606741573033708,
+      "bird_recall": 0.890625,
+      "bird_f1": 0.9243243243243243,
+      "drone_precision": 0.9447368421052632,
+      "drone_recall": 0.9808743169398907,
+      "drone_f1": 0.9624664879356568,
+      "confusion_matrix": [
+        [
+          171,
+          21
+        ],
+        [
+          7,
+          359
+        ]
+      ]
+    },
+    "pure_visual_metrics": {
+      "visual_weight": 1.0,
+      "motion_weight": 0.0,
+      "accuracy": 0.9390681003584229,
+      "macro_f1": 0.9316344033325166,
+      "precision": 0.937777647884031,
+      "recall": 0.9263148907103824,
+      "roc_auc": 0.9826602345173042,
+      "bird_precision": 0.9340659340659341,
+      "bird_recall": 0.8854166666666666,
+      "bird_f1": 0.9090909090909091,
+      "drone_precision": 0.9414893617021277,
+      "drone_recall": 0.9672131147540983,
+      "drone_f1": 0.954177897574124,
+      "confusion_matrix": [
+        [
+          170,
+          22
+        ],
+        [
+          12,
+          354
+        ]
+      ]
+    },
+    "pure_motion_metrics": {
+      "visual_weight": 0.0,
+      "motion_weight": 1.0,
+      "accuracy": 0.8781362007168458,
+      "macro_f1": 0.8613806406359598,
+      "precision": 0.8732377394866851,
+      "recall": 0.8526297814207651,
+      "roc_auc": 0.9185877732240437,
+      "bird_precision": 0.8604651162790697,
+      "bird_recall": 0.7708333333333334,
+      "bird_f1": 0.8131868131868132,
+      "drone_precision": 0.8860103626943006,
+      "drone_recall": 0.9344262295081968,
+      "drone_f1": 0.9095744680851063,
+      "confusion_matrix": [
+        [
+          148,
+          44
+        ],
+        [
+          24,
+          342
+        ]
+      ]
+    },
+    "pure_visual_accuracy": 0.9390681003584229,
+    "pure_motion_accuracy": 0.8781362007168458,
+    "val_sweep_table": [
+      {
+        "visual_weight": 0.0,
+        "motion_weight": 1.0,
+        "accuracy": 0.895017793594306,
+        "macro_f1": 0.8822593646025304,
+        "precision": 0.8817609259968509,
+        "recall": 0.8827653885538742,
+        "roc_auc": 0.9345630902264194,
+        "bird_precision": 0.8412698412698413,
+        "bird_recall": 0.8457446808510638,
+        "bird_f1": 0.843501326259947,
+        "drone_precision": 0.9222520107238605,
+        "drone_recall": 0.9197860962566845,
+        "drone_f1": 0.9210174029451138,
+        "confusion_matrix": [
+          [
+            159,
+            29
+          ],
+          [
+            30,
+            344
+          ]
+        ],
+        "brier_score": 0.08397089964951741,
+        "log_loss": 0.2939104794995541
+      },
+      {
+        "visual_weight": 0.1,
+        "motion_weight": 0.9,
+        "accuracy": 0.9074733096085409,
+        "macro_f1": 0.8960917055410171,
+        "precision": 0.8960917055410171,
+        "recall": 0.8960917055410171,
+        "roc_auc": 0.9565365798156786,
+        "bird_precision": 0.8617021276595744,
+        "bird_recall": 0.8617021276595744,
+        "bird_f1": 0.8617021276595744,
+        "drone_precision": 0.93048128342246,
+        "drone_recall": 0.93048128342246,
+        "drone_f1": 0.93048128342246,
+        "confusion_matrix": [
+          [
+            162,
+            26
+          ],
+          [
+            26,
+            348
+          ]
+        ],
+        "brier_score": 0.07195420792276754,
+        "log_loss": 0.2480427548646835
+      },
+      {
+        "visual_weight": 0.2,
+        "motion_weight": 0.8,
+        "accuracy": 0.9234875444839857,
+        "macro_f1": 0.9141890284391323,
+        "precision": 0.9136488077506844,
+        "recall": 0.9147371714643304,
+        "roc_auc": 0.9684691091136649,
+        "bird_precision": 0.8835978835978836,
+        "bird_recall": 0.8882978723404256,
+        "bird_f1": 0.8859416445623343,
+        "drone_precision": 0.9436997319034852,
+        "drone_recall": 0.9411764705882353,
+        "drone_f1": 0.9424364123159303,
+        "confusion_matrix": [
+          [
+            167,
+            21
+          ],
+          [
+            22,
+            352
+          ]
+        ],
+        "brier_score": 0.06210905544887798,
+        "log_loss": 0.22037293293580573
+      },
+      {
+        "visual_weight": 0.3,
+        "motion_weight": 0.7,
+        "accuracy": 0.9412811387900356,
+        "macro_f1": 0.9341450683370085,
+        "precision": 0.9335787338468303,
+        "recall": 0.9347195357833655,
+        "roc_auc": 0.976006940493799,
+        "bird_precision": 0.91005291005291,
+        "bird_recall": 0.9148936170212766,
+        "bird_f1": 0.9124668435013262,
+        "drone_precision": 0.9571045576407506,
+        "drone_recall": 0.9545454545454546,
+        "drone_f1": 0.9558232931726908,
+        "confusion_matrix": [
+          [
+            172,
+            16
+          ],
+          [
+            17,
+            357
+          ]
+        ],
+        "brier_score": 0.054435442227848754,
+        "log_loss": 0.20014401419528427
+      },
+      {
+        "visual_weight": 0.4,
+        "motion_weight": 0.6,
+        "accuracy": 0.9448398576512456,
+        "macro_f1": 0.9378058924115478,
+        "precision": 0.9396157430640188,
+        "recall": 0.9360706565024461,
+        "roc_auc": 0.9809989759927181,
+        "bird_precision": 0.9243243243243243,
+        "bird_recall": 0.9095744680851063,
+        "bird_f1": 0.9168900804289544,
+        "drone_precision": 0.9549071618037135,
+        "drone_recall": 0.9625668449197861,
+        "drone_f1": 0.9587217043941412,
+        "confusion_matrix": [
+          [
+            171,
+            17
+          ],
+          [
+            14,
+            360
+          ]
+        ],
+        "brier_score": 0.04893336825967986,
+        "log_loss": 0.18475478226546968
+      },
+      {
+        "visual_weight": 0.5,
+        "motion_weight": 0.5,
+        "accuracy": 0.9430604982206405,
+        "macro_f1": 0.9349913244650087,
+        "precision": 0.9430934997644842,
+        "recall": 0.9281203777449084,
+        "roc_auc": 0.9819803163044715,
+        "bird_precision": 0.9431818181818182,
+        "bird_recall": 0.8829787234042553,
+        "bird_f1": 0.9120879120879121,
+        "drone_precision": 0.9430051813471503,
+        "drone_recall": 0.9732620320855615,
+        "drone_f1": 0.9578947368421052,
+        "confusion_matrix": [
+          [
+            166,
+            22
+          ],
+          [
+            10,
+            364
+          ]
+        ],
+        "brier_score": 0.045602833544371314,
+        "log_loss": 0.1732947663828057
+      },
+      {
+        "visual_weight": 0.6,
+        "motion_weight": 0.4,
+        "accuracy": 0.9395017793594306,
+        "macro_f1": 0.9311244719350606,
+        "precision": 0.9376463014981273,
+        "recall": 0.9254465809534645,
+        "roc_auc": 0.98233587438844,
+        "bird_precision": 0.9325842696629213,
+        "bird_recall": 0.8829787234042553,
+        "bird_f1": 0.907103825136612,
+        "drone_precision": 0.9427083333333334,
+        "drone_recall": 0.9679144385026738,
+        "drone_f1": 0.9551451187335093,
+        "confusion_matrix": [
+          [
+            166,
+            22
+          ],
+          [
+            12,
+            362
+          ]
+        ],
+        "brier_score": 0.0444438380819231,
+        "log_loss": 0.16562293739398073
+      },
+      {
+        "visual_weight": 0.7,
+        "motion_weight": 0.3,
+        "accuracy": 0.9341637010676157,
+        "macro_f1": 0.924940891945061,
+        "precision": 0.9321080049893609,
+        "recall": 0.9187905336215725,
+        "roc_auc": 0.9824354306519513,
+        "bird_precision": 0.9265536723163842,
+        "bird_recall": 0.8723404255319149,
+        "bird_f1": 0.8986301369863013,
+        "drone_precision": 0.9376623376623376,
+        "drone_recall": 0.9652406417112299,
+        "drone_f1": 0.9512516469038208,
+        "confusion_matrix": [
+          [
+            164,
+            24
+          ],
+          [
+            13,
+            361
+          ]
+        ],
+        "brier_score": 0.04545638187233522,
+        "log_loss": 0.16228595789817934
+      },
+      {
+        "visual_weight": 0.8,
+        "motion_weight": 0.2,
+        "accuracy": 0.9323843416370107,
+        "macro_f1": 0.9228021978021979,
+        "precision": 0.9306847621290626,
+        "recall": 0.9161309591534873,
+        "roc_auc": 0.9833172147001935,
+        "bird_precision": 0.9261363636363636,
+        "bird_recall": 0.8670212765957447,
+        "bird_f1": 0.8956043956043956,
+        "drone_precision": 0.9352331606217616,
+        "drone_recall": 0.9652406417112299,
+        "drone_f1": 0.95,
+        "confusion_matrix": [
+          [
+            163,
+            25
+          ],
+          [
+            13,
+            361
+          ]
+        ],
+        "brier_score": 0.04864046491560768,
+        "log_loss": 0.1650518097005091
+      },
+      {
+        "visual_weight": 0.9,
+        "motion_weight": 0.1,
+        "accuracy": 0.9306049822064056,
+        "macro_f1": 0.9208836428610103,
+        "precision": 0.9279844449335974,
+        "recall": 0.9147940607577654,
+        "roc_auc": 0.9846683354192741,
+        "bird_precision": 0.9209039548022598,
+        "bird_recall": 0.8670212765957447,
+        "bird_f1": 0.8931506849315068,
+        "drone_precision": 0.935064935064935,
+        "drone_recall": 0.9625668449197861,
+        "drone_f1": 0.9486166007905138,
+        "confusion_matrix": [
+          [
+            163,
+            25
+          ],
+          [
+            14,
+            360
+          ]
+        ],
+        "brier_score": 0.05399608721174048,
+        "log_loss": 0.17969296916188873
+      },
+      {
+        "visual_weight": 1.0,
+        "motion_weight": 0.0,
+        "accuracy": 0.9270462633451957,
+        "macro_f1": 0.9170611081315533,
+        "precision": 0.9226701868518168,
+        "recall": 0.9121202639663215,
+        "roc_auc": 0.9829047673227899,
+        "bird_precision": 0.9106145251396648,
+        "bird_recall": 0.8670212765957447,
+        "bird_f1": 0.888283378746594,
+        "drone_precision": 0.9347258485639687,
+        "drone_recall": 0.9572192513368984,
+        "drone_f1": 0.9458388375165125,
+        "confusion_matrix": [
+          [
+            163,
+            25
+          ],
+          [
+            16,
+            358
+          ]
+        ],
+        "brier_score": 0.061523248761144025,
+        "log_loss": 0.29075583739701133
+      }
+    ],
+    "sweep_table": [
+      {
+        "visual_weight": 0.0,
+        "motion_weight": 1.0,
+        "accuracy": 0.8781362007168458,
+        "macro_f1": 0.8613806406359598,
+        "precision": 0.8732377394866851,
+        "recall": 0.8526297814207651,
+        "roc_auc": 0.9185877732240437,
+        "bird_precision": 0.8604651162790697,
+        "bird_recall": 0.7708333333333334,
+        "bird_f1": 0.8131868131868132,
+        "drone_precision": 0.8860103626943006,
+        "drone_recall": 0.9344262295081968,
+        "drone_f1": 0.9095744680851063,
+        "confusion_matrix": [
+          [
+            148,
+            44
+          ],
+          [
+            24,
+            342
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.1,
+        "motion_weight": 0.9,
+        "accuracy": 0.8924731182795699,
+        "macro_f1": 0.8773392734147163,
+        "precision": 0.8912825955124317,
+        "recall": 0.8672728825136613,
+        "roc_auc": 0.9513746584699454,
+        "bird_precision": 0.888235294117647,
+        "bird_recall": 0.7864583333333334,
+        "bird_f1": 0.8342541436464088,
+        "drone_precision": 0.8943298969072165,
+        "drone_recall": 0.9480874316939891,
+        "drone_f1": 0.9204244031830239,
+        "confusion_matrix": [
+          [
+            151,
+            41
+          ],
+          [
+            19,
+            347
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.2,
+        "motion_weight": 0.8,
+        "accuracy": 0.8978494623655914,
+        "macro_f1": 0.8833042872080864,
+        "precision": 0.8982902602637624,
+        "recall": 0.8726092896174863,
+        "roc_auc": 0.9689349954462659,
+        "bird_precision": 0.8994082840236687,
+        "bird_recall": 0.7916666666666666,
+        "bird_f1": 0.8421052631578947,
+        "drone_precision": 0.897172236503856,
+        "drone_recall": 0.953551912568306,
+        "drone_f1": 0.9245033112582781,
+        "confusion_matrix": [
+          [
+            152,
+            40
+          ],
+          [
+            17,
+            349
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.3,
+        "motion_weight": 0.7,
+        "accuracy": 0.9121863799283154,
+        "macro_f1": 0.8996826328630918,
+        "precision": 0.9152659679651968,
+        "recall": 0.8884904371584699,
+        "roc_auc": 0.9788393670309654,
+        "bird_precision": 0.9230769230769231,
+        "bird_recall": 0.8125,
+        "bird_f1": 0.8642659279778393,
+        "drone_precision": 0.9074550128534704,
+        "drone_recall": 0.9644808743169399,
+        "drone_f1": 0.9350993377483444,
+        "confusion_matrix": [
+          [
+            156,
+            36
+          ],
+          [
+            13,
+            353
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.4,
+        "motion_weight": 0.6,
+        "accuracy": 0.9265232974910395,
+        "macro_f1": 0.9170013386880856,
+        "precision": 0.9265314293340451,
+        "recall": 0.9093237704918032,
+        "roc_auc": 0.9843465391621129,
+        "bird_precision": 0.9265536723163842,
+        "bird_recall": 0.8541666666666666,
+        "bird_f1": 0.8888888888888888,
+        "drone_precision": 0.926509186351706,
+        "drone_recall": 0.9644808743169399,
+        "drone_f1": 0.9451137884872824,
+        "confusion_matrix": [
+          [
+            164,
+            28
+          ],
+          [
+            13,
+            353
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.5,
+        "motion_weight": 0.5,
+        "accuracy": 0.9498207885304659,
+        "macro_f1": 0.9433954061299905,
+        "precision": 0.952705499704317,
+        "recall": 0.9357496584699454,
+        "roc_auc": 0.9877476092896176,
+        "bird_precision": 0.9606741573033708,
+        "bird_recall": 0.890625,
+        "bird_f1": 0.9243243243243243,
+        "drone_precision": 0.9447368421052632,
+        "drone_recall": 0.9808743169398907,
+        "drone_f1": 0.9624664879356568,
+        "confusion_matrix": [
+          [
+            171,
+            21
+          ],
+          [
+            7,
+            359
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.6,
+        "motion_weight": 0.4,
+        "accuracy": 0.946236559139785,
+        "macro_f1": 0.9391856544989536,
+        "precision": 0.9500089243217515,
+        "recall": 0.930541325136612,
+        "roc_auc": 0.987519922586521,
+        "bird_precision": 0.9602272727272727,
+        "bird_recall": 0.8802083333333334,
+        "bird_f1": 0.9184782608695652,
+        "drone_precision": 0.9397905759162304,
+        "drone_recall": 0.9808743169398907,
+        "drone_f1": 0.9598930481283422,
+        "confusion_matrix": [
+          [
+            169,
+            23
+          ],
+          [
+            7,
+            359
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.7,
+        "motion_weight": 0.3,
+        "accuracy": 0.9480286738351255,
+        "macro_f1": 0.941293629803768,
+        "precision": 0.9513545976244495,
+        "recall": 0.9331454918032787,
+        "roc_auc": 0.9870645491803278,
+        "bird_precision": 0.96045197740113,
+        "bird_recall": 0.8854166666666666,
+        "bird_f1": 0.9214092140921409,
+        "drone_precision": 0.9422572178477691,
+        "drone_recall": 0.9808743169398907,
+        "drone_f1": 0.9611780455153949,
+        "confusion_matrix": [
+          [
+            170,
+            22
+          ],
+          [
+            7,
+            359
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.8,
+        "motion_weight": 0.2,
+        "accuracy": 0.946236559139785,
+        "macro_f1": 0.9393522208535614,
+        "precision": 0.9485807214665878,
+        "recall": 0.9317793715846994,
+        "roc_auc": 0.9867657103825137,
+        "bird_precision": 0.9550561797752809,
+        "bird_recall": 0.8854166666666666,
+        "bird_f1": 0.918918918918919,
+        "drone_precision": 0.9421052631578948,
+        "drone_recall": 0.9781420765027322,
+        "drone_f1": 0.9597855227882037,
+        "confusion_matrix": [
+          [
+            170,
+            22
+          ],
+          [
+            8,
+            358
+          ]
+        ]
+      },
+      {
+        "visual_weight": 0.9,
+        "motion_weight": 0.1,
+        "accuracy": 0.9408602150537635,
+        "macro_f1": 0.9333779554622913,
+        "precision": 0.9417240311905779,
+        "recall": 0.9264429644808743,
+        "roc_auc": 0.9860257285974499,
+        "bird_precision": 0.9441340782122905,
+        "bird_recall": 0.8802083333333334,
+        "bird_f1": 0.9110512129380054,
+        "drone_precision": 0.9393139841688655,
+        "drone_recall": 0.9726775956284153,
+        "drone_f1": 0.9557046979865772,
+        "confusion_matrix": [
+          [
+            169,
+            23
+          ],
+          [
+            10,
+            356
+          ]
+        ]
+      },
+      {
+        "visual_weight": 1.0,
+        "motion_weight": 0.0,
+        "accuracy": 0.9390681003584229,
+        "macro_f1": 0.9316344033325166,
+        "precision": 0.937777647884031,
+        "recall": 0.9263148907103824,
+        "roc_auc": 0.9826602345173042,
+        "bird_precision": 0.9340659340659341,
+        "bird_recall": 0.8854166666666666,
+        "bird_f1": 0.9090909090909091,
+        "drone_precision": 0.9414893617021277,
+        "drone_recall": 0.9672131147540983,
+        "drone_f1": 0.954177897574124,
+        "confusion_matrix": [
+          [
+            170,
+            22
+          ],
+          [
+            12,
+            354
+          ]
+        ]
+      }
+    ],
+    "sample_count": 558,
+    "val_sample_count": 562
+  }
+}

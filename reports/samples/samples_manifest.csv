@@ -1,0 +1,9 @@
+category,dataset,source_video_id,frame_index,timestamp_seconds,modality,class,status,bbox_x,bbox_y,bbox_w,bbox_h,area_px
+ir_bird,lat_birddrone,video_15,4326,173.04,IR,bird,valid,307.21,434.7,10.51,8.67,91.1217
+ir_bird,lat_birddrone,video_13,371,14.84,IR,bird,valid,1074.82,842.14,10.72,7.37,79.0064
+ir_bird,lat_birddrone,video_10,213,8.52,IR,bird,valid,1212.85,317.03,32.0,30.32,970.24
+ir_bird,lat_birddrone,video_16,209,8.36,IR,bird,valid,198.61,776.91,12.74,12.74,162.3076
+small_target,lat_birddrone,video_14,2703,108.12,IR,bird,valid,631.94,617.94,7.53,5.72,43.0716
+small_target,lat_birddrone,video_14,2333,93.32,IR,bird,valid,1607.12,706.9,7.8,6.61,51.558
+small_target,lat_birddrone,video_14,2148,85.92,IR,bird,valid,920.91,754.12,9.42,6.8,64.056
+small_target,lat_birddrone,video_14,1001,40.04,IR,bird,valid,943.61,703.13,11.41,8.56,97.6696
