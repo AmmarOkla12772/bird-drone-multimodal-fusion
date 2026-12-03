@@ -146,6 +146,11 @@ bird-drone-multimodal-fusion/
 
 ---
 
+## Authors
+
+* **Ammar Okla** ([@AmmarOkla12772](https://github.com/AmmarOkla12772))
+* **Ali Eissa** ([@alieissa-commits](https://github.com/alieissa-commits))
+
 ## Licensing & Third-Party Assets
 
 * **Original Code (`src/`, `tests/`, `configs/`):** Released under the [MIT License](LICENSE).

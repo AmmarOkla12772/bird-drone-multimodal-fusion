@@ -5,6 +5,9 @@ type: software
 authors:
   - given-names: Ammar
     family-names: Okla
+  - given-names: Ali
+    family-names: Eissa
+    email: "ali.eissa.dev@gmail.com"
 repository-code: "https://github.com/AmmarOkla12772/bird-drone-multimodal-fusion"
 url: "https://github.com/AmmarOkla12772/bird-drone-multimodal-fusion"
 license: MIT
